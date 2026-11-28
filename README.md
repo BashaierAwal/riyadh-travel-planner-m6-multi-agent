@@ -2,6 +2,8 @@
 
 The revised comparison follows the updated M5 evaluation. It keeps the approved datasets and G01–G20, adds H01–H20, and gives both systems the same checking tools and a maximum of three repairs.
 
+- [Current 540-attempt study scope](revision/SCOPE_AMENDMENT_2026-11-29.md)
+- [Completion checklist and final analysis](revision/AMENDED_COMPLETION_CHECKLIST.md)
 - [Revised protocol](revision/PROTOCOL.md)
 - [Current status](revision/STATUS.md)
 - [Verified checkpoint and current execution](revision/reports/PROGRESS.md)

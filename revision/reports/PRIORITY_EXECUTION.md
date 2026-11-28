@@ -1,5 +1,7 @@
 # Hard case execution priority
 
+**29 November update:** the [dated scope amendment](../SCOPE_AMENDMENT_2026-11-29.md) limits secondary comparisons to H01–H20 and sets the total to 540 attempts. Main comparisons still require all forty cases. Earlier scope statements below describe the historical plan. Queue order, saved outcomes and frozen generation settings remain intact.
+
 The execution order was registered on 27 November 2026 while a three-day deadline was in place. The main model had reached its daily free request quota after 54 saved records, so the revised queue prioritised the twenty new hard cases. On 28 November the deadline constraint was removed and the full 840-run plan was explicitly retained. The registered queue remains unchanged. All forty registered requests remain planned. No case, input, seed, model, score or per-record limit is changed.
 
 An already-started original case finishes before the queue moves to H01–H20. The original conditions and seed order within each case remain unchanged, including the alternating order of the two systems. Completed records, including failures, are never retried or relabelled. Remaining untouched original cases stay queued after the hard group.
