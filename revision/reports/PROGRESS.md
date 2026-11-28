@@ -1,3 +1,15 @@
+# Verified checkpoint — 29 November 2026, 02:34 Riyadh
+
+The current reduced study requires 540 attempts. Verified backups contain 103 main attempts plus 101 second-model attempts. The latter include 83 hard-case attempts and 18 supplementary original-case attempts. Thus **186 of 540 selected attempts are backed up and verified; 354 remain**. Counts include failures. The live worker may have advanced; only this checkpoint is claimed here.
+
+The [101-attempt second-model archive](../evidence/Riyadh_Review_Second_Model_Checkpoint_101.tar.xz) passed native Colab verification and independent Python 3.12 replay, with no numerical differences. Its 834 generation requests passed the [registered-settings audit](SECOND_MODEL_SETTINGS_CHECK_101.json). There are 37 retained internal request-limit failures and 30 service failures: 21 HTTP 503, 8 connection/timeouts and 1 daily-quota response. The archive contains completed attempts only. Published archive SHA256: `c1fc53980076b5ca7c69d55d2c79090dced35e489889c0ec4f56b1c603da5c04`; original ZIP SHA256: `cb326410afb05bc0d2a2648782035c66c49faf39ec6673dd0d154dcb602ec4c7`.
+
+The [dated scope amendment](../SCOPE_AMENDMENT_2026-11-29.md) records the reduction after partial outcomes existed. Complete selected groups, including all failed attempts, are required. No partial performance comparison or claim of submission readiness is made. The bounded continuation has resumed under the frozen generation source; no provider switch was made.
+
+## Earlier checkpoints and scope history
+
+The dated entries below are historical. Their earlier 840-attempt target is superseded by the amendment.
+
 # Current completion target — 29 November 2026
 
 The [scope amendment](../SCOPE_AMENDMENT_2026-11-29.md) defines 540 required Gemini attempts. The latest verified [M5 progress record](https://github.com/BashaierAwal/riyadh-travel-planner-m5-final/blob/main/revision/reports/PROGRESS.md) contains 200 saved attempts: 182 count toward the amended design and 18 are preserved supplementary evidence. The older M6 snapshot below remains historical. The selected remainder is 358. The historical 840-entry manifests remain intact. No newer live count is claimed here.
