@@ -1,3 +1,7 @@
+# Current scope — 29 November 2026
+
+The [dated amendment](SCOPE_AMENDMENT_2026-11-29.md) replaces the 840-attempt completion target with 540 Gemini attempts: main all forty cases; secondary comparisons on all twenty hard cases. Latest verified evidence contributes 182 attempts; 18 additional saved original-case second-model attempts remain archived outside this target. Remaining selected attempts: 358. Live continuation must be checked before claiming further progress.
+
 # Review update status
 
 Updated 28 November 2026. This page separates implemented changes from experiments that still need saved results.

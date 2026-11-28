@@ -46,9 +46,9 @@ Eleven original records failed structural feasibility: nine contained repeated a
 
 The main grid contains forty requests, three seeds and two systems: 240 records. A dated execution appendix prioritises the twenty hard requests after finishing any started original case, preserving all registered units and their within-case condition order. Group completion and full-grid completion are reported separately. The primary model is gemini-3.5-flash-lite. Original and additional cases are reported separately. The historical M5 V3 baseline remains available as context, but its sixty runs are not pooled with the revised baseline because the tools and repair policy differ.
 
-Two component-removal variants each run the same 120 case and seed combinations. One removes the feasibility specialist while leaving its tools available to the coordinator. The other removes the repair loop while keeping the initial team workflow. Each is compared with the full team from the main grid.
+Under the [29 November scope amendment](../revision/SCOPE_AMENDMENT_2026-11-29.md), two component-removal variants each run all twenty hard cases with three seeds: 60 attempts per variant, 120 total. One removes the feasibility specialist while leaving its tools available to the coordinator. The other removes the repair loop while keeping the initial team workflow. Each is compared with the full team from the main grid.
 
-A second 240-record grid runs both systems with gemini-3.1-flash-lite. A further 120-record condition changes only the coordinator to gemini-3-flash-preview, keeping the specialists on the main model. This tests a different coordinator; an improvement is not assumed from its model name.
+A second 120-record group runs both systems on H01–H20 with gemini-3.1-flash-lite. A further 60-record hard-case condition changes only the coordinator to gemini-3-flash-preview, keeping the specialists on the main model. This tests a different coordinator; an improvement is not assumed from its model name.
 
 ## Measures and analysis
 
@@ -97,3 +97,5 @@ The source pages below were checked on 27 November 2026. They identify the upstr
 | Mohammed Alsubaie, [Riyadh Hotels](https://www.kaggle.com/datasets/mohammedalsubaie/riyadh-hotels), Kaggle | Apache 2.0 |
 
 The unknown restaurant licence and conflicting shopping-source terms remain unresolved. The [source record](../revision/DATA_SOURCES.md) documents these limits. Public availability alone does not grant permission to redistribute a dataset.
+
+The amended study requires 540 attempts. The reduction was approved after partial Gemini outcomes existed and is reported as a dated scope change, not an outcome-blind preregistration. Secondary conclusions are limited to the twenty hard cases. Earlier saved original-case secondary attempts remain supplementary evidence and are not pooled into this target.

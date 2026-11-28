@@ -1,5 +1,7 @@
 # Revised evaluation protocol
 
+**Current scope:** the [29 November amendment](SCOPE_AMENDMENT_2026-11-29.md) sets a 540-attempt Gemini study. Earlier full-grid counts below document the original design; the dated amendment defines which groups must now be completed.
+
 ## Purpose
 
 The original tests often give full marks for budget matching and tool coverage. This extension tests whether checking and repairing a whole plan helps when requirements compete. It preserves the approved data, original cases and original scores.

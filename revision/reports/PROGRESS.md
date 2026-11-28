@@ -1,3 +1,7 @@
+# Current completion target — 29 November 2026
+
+The [scope amendment](../SCOPE_AMENDMENT_2026-11-29.md) defines 540 required Gemini attempts. The latest verified [M5 progress record](https://github.com/BashaierAwal/riyadh-travel-planner-m5-final/blob/main/revision/reports/PROGRESS.md) contains 200 saved attempts: 182 count toward the amended design and 18 are preserved supplementary evidence. The older M6 snapshot below remains historical. The selected remainder is 358. The historical 840-entry manifests remain intact. No newer live count is claimed here.
+
 # Current experiment progress
 
 Updated 28 November 2026, 20:42 Riyadh. The revised comparison is incomplete. Counts below describe verified saved snapshots, including failed attempts.
