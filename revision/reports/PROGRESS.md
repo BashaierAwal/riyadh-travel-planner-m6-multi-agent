@@ -1,3 +1,11 @@
+# Live resumption — 29 November 2026, 03:18 Riyadh
+
+An immediate guarded retry was requested after the quota stop. The second model passed both synthetic availability checks with HTTP 200, and the next unstarted study attempt, treatment H16 with seed 22, was observed active with three HTTP 200 responses. The generation worker has therefore resumed before the scheduled reset check. No completed failed attempt was retried or replaced. Availability can change, so this observation is not a guarantee that the rest of the batch will finish.
+
+The verified backed-up count remains **199 of 540 selected attempts**, with 341 remaining and 18 supplementary attempts retained separately. An active unfinished attempt is not counted as saved. The guarded 11:00:30 Riyadh resumption checker remains a fallback and will wait if a generation queue is still active.
+
+## Previous verified checkpoint and quota observations
+
 # Current verified status — 29 November 2026, 03:04 Riyadh
 
 **199 of 540 selected attempts are saved, backed up and verified; 341 remain.** Another 18 saved original-case second-model attempts are retained separately. Counts include failures.

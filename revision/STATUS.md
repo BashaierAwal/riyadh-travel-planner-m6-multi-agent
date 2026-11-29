@@ -1,6 +1,6 @@
 # Current scope — 29 November 2026
 
-The [dated amendment](SCOPE_AMENDMENT_2026-11-29.md) replaces the 840-attempt completion target with 540 Gemini attempts: main all forty cases; secondary comparisons on all twenty hard cases. Latest verified evidence contributes 199 selected attempts; 18 additional saved original-case second-model attempts remain archived outside this target. Remaining selected attempts: 341. The queue is waiting after provider quota errors. A one-time resumption check is scheduled for 11:00:30 Riyadh on 29 November, subject to Colab and Drive remaining available.
+The [dated amendment](SCOPE_AMENDMENT_2026-11-29.md) replaces the 840-attempt completion target with 540 Gemini attempts: main all forty cases; secondary comparisons on all twenty hard cases. Latest verified evidence contributes 199 selected attempts; 18 additional saved original-case second-model attempts remain archived outside this target. Remaining selected attempts: 341. An immediate retry at 03:18 Riyadh passed the second-model availability checks and resumed an unstarted study attempt; its first three responses were HTTP 200. The 11:00:30 Riyadh reset check remains a fallback, subject to Colab and Drive remaining available.
 
 # Review update status
 
