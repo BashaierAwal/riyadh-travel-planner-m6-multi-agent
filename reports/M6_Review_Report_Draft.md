@@ -24,13 +24,13 @@ Both systems can search the same three datasets and call the same deterministic 
 
 After the initial plan, both systems receive deterministic feedback. The single agent makes its own repairs; the team's feasibility specialist reviews the findings before the coordinator repairs the plan. There are at most three outer repair rounds. Drafting and checking calls within a round are logged separately. Each model stage is limited to twelve HTTP requests, and each complete system run is limited to sixty.
 
-The shared execution policy uses temperature zero, requested seeds 11, 22 and 33, an 8,192-output-token ceiling, a sixty-second timeout and at least twelve seconds between HTTP request starts. There are no hidden provider retries. Every completed failed record remains in the results. An intermediate draft cannot replace a missing final answer.
+The shared execution policy uses temperature zero, three repetitions labelled 11, 22 and 33, an 8,192-output-token ceiling, a sixty-second timeout and at least three seconds between HTTP request starts. The Responses API receives no seed parameter; the labels identify repetitions. There are no hidden provider retries. Every completed failed record remains in the results. An intermediate draft cannot replace a missing final answer.
 
 ## Original M5 baseline
 
-The original M5 V3 evidence was rechecked for all sixty records: twenty original requests and three seeds. Its saved scores are shown here as historical context. The revised baseline has different tools and a repair policy, so these records are not pooled with it or used as its paired comparison. V2 evidence is not used for the baseline claims below.
+The original M5 V3 evidence was rechecked for all sixty records: twenty original requests and three repetitions. Its saved scores are shown here as historical context. The revised baseline has different tools and a repair policy, so these records are not pooled with it or used as its paired comparison. V2 evidence is not used for the baseline claims below.
 
-| Measure | Mean ± SD of three seed means (%) | SD across sixty runs (percentage points) |
+| Measure | Mean ± SD of three repetition means (%) | SD across sixty runs (percentage points) |
 |---|---:|---:|
 | Activity preference match | 93.50 ± 2.89 | 19.44 |
 | Restaurant budget match | 96.67 ± 2.89 | 18.10 |
@@ -38,17 +38,21 @@ The original M5 V3 evidence was rechecked for all sixty records: twenty original
 | Structural itinerary feasibility | 81.67 ± 2.89 | 39.02 |
 | Search-tool coverage | 100.00 ± 0.00 | 0.00 |
 
-Structural pass³ was 80%: sixteen of twenty original cases passed structural itinerary feasibility on all three seeds. This historical measure does not certify the new distance, hotel-cost, interest-quota or search-grounding rules. Search-tool coverage records whether each search tool was used; it does not prove that every selected place was returned by search.
+Structural pass³ was 80%: sixteen of twenty original cases passed structural itinerary feasibility on all three repetitions. This historical measure does not certify the new distance, hotel-cost, interest-quota or search-grounding rules. Search-tool coverage records whether each search tool was used; it does not prove that every selected place was returned by search.
 
 Eleven original records failed structural feasibility: nine contained repeated activities and two had no readable output. For example, G05 with seed 33 selected ACT_00813 on both day 1 and day 5. G07 with seed 22 failed to return a readable itinerary. These are saved outcome examples, not evidence that removing or adding a particular team role caused the failure. The [recheck evidence](../revision/reports/M5_V3_RECHECK.json) contains all counts and examples.
 
 ## Experimental comparisons
 
-The main grid contains forty requests, three seeds and two systems: 240 records. A dated execution appendix prioritises the twenty hard requests after finishing any started original case, preserving all registered units and their within-case condition order. Group completion and full-grid completion are reported separately. The primary model is gemini-3.5-flash-lite. Original and additional cases are reported separately. The historical M5 V3 baseline remains available as context, but its sixty runs are not pooled with the revised baseline because the tools and repair policy differ.
+The main OpenAI grid contains forty requests, three repetitions and two systems: 240 records. The primary model is `gpt-4.1-mini-2025-04-14`. Conditions reverse order on alternate case/repetition pairs. G01–G20 and H01–H20 are reported separately as well as together. The historical M5 V3 baseline remains context and is not pooled with the revised matched baseline.
 
-Under the [29 November scope amendment](../revision/SCOPE_AMENDMENT_2026-11-29.md), two component-removal variants each run all twenty hard cases with three seeds: 60 attempts per variant, 120 total. One removes the feasibility specialist while leaving its tools available to the coordinator. The other removes the repair loop while keeping the initial team workflow. Each is compared with the full team from the main grid.
+Two component-removal variants each run all twenty hard cases with three repetitions: sixty attempts per variant. One removes the feasibility specialist while leaving its tools available to the coordinator. The other removes the repair loop while keeping the initial team workflow. Each is compared with the matched full-team H20 subset.
 
-A second 120-record group runs both systems on H01–H20 with gemini-3.1-flash-lite. A further 60-record hard-case condition changes only the coordinator to gemini-3-flash-preview, keeping the specialists on the main model. This tests a different coordinator; an improvement is not assumed from its model name.
+A second 120-record group runs both systems on H01–H20 using `gpt-4o-mini-2024-07-18`. A further sixty-record hard-case condition changes only the coordinator to `gpt-4.1-2025-04-14`, with the specialists still using the main model. An improvement is not assumed.
+
+The [dated provider amendment](../openai_study/PROTOCOL.md) defines these 540 attempts. The provider change followed partial Gemini results and repeated daily service limits, so it is not an outcome-blind preregistration. The separate P00 development pilots identified repeated searches in the smaller model's activity role. The main model was selected after it completed both P00 workflows. A shared stage-boundary instruction clarifies that each role should return its own message once it has sufficient information. No formal case was used to tune this instruction. All pilots and partial Gemini records remain outside the new comparison.
+
+The fixed source is M5 commit `b1847286cadf7d64c4003619fae54841da2e2297`. Raw requests, responses, tool calls, plans and checks are retained with source and data hashes. Every completed failure remains in its denominator. The three OpenAI labels are repetitions, not controllable random seeds. A separate G01 same-configuration check assesses limited repeatability without establishing general determinism.
 
 ## Measures and analysis
 
@@ -56,7 +60,7 @@ The original scores remain visible: activity preference match, restaurant budget
 
 The primary outcome is complete-constraint success on H01–H20, including search grounding. Other measures are broken-rule count, repair rounds, tool calls, HTTP requests, tokens, estimated cost and execution time. An unreadable output fails complete-constraint success and receives a no-output label. Its missing route cannot be interpreted as a successful distance check.
 
-For each condition, the report gives the mean and sample standard deviation of the three seed means, alongside variation across runs. Pass³ is the share of cases that pass on all three runs. Conditions are compared using one mean paired difference per case, preserving its three seeds together. The 95% bootstrap interval uses 20,000 case resamples. A two-sided sign-flip test also operates on case means. Secondary outcomes and component-removal comparisons are exploratory.
+For each condition, the report gives the mean and sample standard deviation of the three repetition means, alongside variation across runs. Pass³ is the share of cases that pass on all three runs. Conditions are compared using one mean paired difference per case, preserving its three repetitions together. The 95% bootstrap interval uses 20,000 case resamples. A two-sided sign-flip test also operates on case means. Secondary outcomes and component-removal comparisons are exploratory.
 
 Per-attempt execution time includes failed runs. Total elapsed time for an attempt, measured scheduled pacing and elapsed time excluding pacing are reported separately. Service checks, cooldowns and daily-quota waits occur between attempts and are logged separately; they are outside the measured time for an individual attempt. Time excluding pacing still includes network, tool and local processing. Cost estimates use dated official prices for the exact model and observed billable tokens, including thinking tokens where reported. List-price estimates remain separate from actual billing. Separate service-readiness requests are logged as operational overhead and excluded from individual planning-case costs. Cost and speed are interpreted alongside success, since an early failure can consume less time or fewer tokens.
 
@@ -80,7 +84,7 @@ Service errors and registered request-limit failures are counted separately with
 
 The original data limits preference matching in G05, G08 and G15 when activities must be unique. Their maximum activity preference match is 90%, 66.67% and 80%, respectively. These ceilings do not make every structurally valid plan impossible: using another activity can fill a slot while lowering preference match. The requests remain unchanged, and such tradeoffs must be distinguished from model or coordination failures.
 
-The study evaluates a fixed local dataset and a small set of designed requests. The added cases combine five interest pairs with four budget and distance scenarios. Shared templates limit diversity, so case-level intervals should not be read as uncertainty for every kind of travel request. Straight-line routes, historical median prices and a checked feasible example do not establish real-world booking feasibility. Model versions, service conditions and requested seed behavior can also affect reproducibility. Across-computer replay allows a 1e-12 km tolerance only for calculated route numbers; hashes, scores and rule decisions remain exact. The twenty deterministic feasible examples produced identical rule decisions in Colab and on the Mac. One same-seed case was repeated twice and produced the same readable plan; this does not establish general determinism.
+The study evaluates a fixed local dataset and a small set of designed requests. The added cases combine five interest pairs with four budget and distance scenarios. Shared templates limit diversity, so case-level intervals should not be read as uncertainty for every kind of travel request. Straight-line routes, historical median prices and a checked feasible example do not establish real-world booking feasibility. Model versions, service conditions and provider behavior can also affect reproducibility. Across-computer replay allows a 1e-12 km tolerance only for calculated route numbers; hashes, scores and rule decisions remain exact. The twenty deterministic feasible examples produced identical rule decisions in Colab and on the Mac. The earlier Gemini same-seed check produced matching readable plans on one case. The separate OpenAI G01 check also returned two readable, identical plans under the same configuration. No API seed was sent; neither pair establishes general determinism.
 
 Dataset sources and licences are documented in the revision. The restaurant source lists its licence as unknown, and the shopping source has conflicting licence information. These unresolved terms must remain visible. Credentials are kept outside source files and saved model journals.
 
@@ -98,4 +102,4 @@ The source pages below were checked on 27 November 2026. They identify the upstr
 
 The unknown restaurant licence and conflicting shopping-source terms remain unresolved. The [source record](../revision/DATA_SOURCES.md) documents these limits. Public availability alone does not grant permission to redistribute a dataset.
 
-The amended study requires 540 attempts. The reduction was approved after partial Gemini outcomes existed and is reported as a dated scope change, not an outcome-blind preregistration. Secondary conclusions are limited to the twenty hard cases. Earlier saved original-case secondary attempts remain supplementary evidence and are not pooled into this target.
+The active OpenAI study requires 540 fresh attempts. Earlier Gemini attempts remain historical evidence and are not pooled into this target. Secondary conclusions concern H01–H20 only.

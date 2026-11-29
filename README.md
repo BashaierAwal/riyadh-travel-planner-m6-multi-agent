@@ -6,18 +6,18 @@ The new OpenAI study uses separate matched cohorts; partial Gemini records remai
 
 The revised comparison follows the updated M5 evaluation. It keeps the approved datasets and G01–G20, adds H01–H20, and gives both systems the same checking tools and a maximum of three repairs.
 
-- [Current 540-attempt study scope](revision/SCOPE_AMENDMENT_2026-11-29.md)
-- [Completion checklist and final analysis](revision/AMENDED_COMPLETION_CHECKLIST.md)
-- [Revised protocol](revision/PROTOCOL.md)
+- [Current OpenAI study scope](openai_study/PROTOCOL.md)
+- [Current run and completion instructions](openai_study/README.md)
+- [Current protocol](openai_study/PROTOCOL.md)
 - [Current status](revision/STATUS.md)
-- [Verified checkpoint and current execution](revision/reports/PROGRESS.md)
+- [Current study status](reports/M6_Current_Status.md)
 - [Draft of the revised M6 evaluation](reports/M6_Review_Report_Draft.md)
 - [Original and harder cases](revision/cases/)
-- [Shared implementation and run instructions](revision/README.md)
-- [Verified development pilot](revision/reports/PILOT_v1.md)
+- [Shared implementation and run instructions](openai_study/README.md)
+- [Development pilot results](openai_study/PILOT_REVIEW.json)
 - [Dataset references and licence checks](revision/DATA_SOURCES.md)
 
-The new formal comparison is not yet complete. The earlier experiment and its evidence are preserved below as history. Its results are not results for the harder requests or the revised repair workflow.
+The new [reproduction notebook](notebooks/M6_OpenAI_Review.ipynb) starts with all paid-run controls off. The new formal comparison is not yet complete. The earlier experiment and its evidence are preserved below as history. Its results are not results for the harder requests or the revised repair workflow.
 
 ## Earlier M6 experiment
 
@@ -39,7 +39,7 @@ Working Drive notebook: [M6_Colab_Run.ipynb](https://colab.research.google.com/d
 
 The frozen scorer, search tools, data and golden cases are copied from verified M5 commit e59f1b49c0c6d7d695a885df6cf9fafe4113ab61. See M6_Provenance.json.
 
-GitHub includes the [120 complete formal-v3 records and tool journals](m6_runs/formal-v3/), [comparison, per-record scores and cost estimates](reports/formal-v3/), and [saved-evidence audit](reports/M6_Formal_Audit.json). No separate archive or model key is needed to verify the formal results. See [run storage and verification](m6_runs/README.md).
+GitHub includes the [120 complete formal-v3 records and tool journals](m6_runs/formal-v3/), [comparison and cost summary](reports/M6_Report.md), and [saved-evidence audit](reports/M6_Formal_Audit.json). No separate archive or model key is needed to verify the formal results. See [run storage and verification](m6_runs/README.md).
 
 Formal-v1 is incomplete after runtime-storage loss: only 12 raw records are recovered despite a 114-record progress log. See [the execution incident](reports/M6_Execution_Incident.md). No complete formal-v1 comparison is claimed; formal-v2 then stopped after five requests because the provider reported its daily free-tier quota exhausted. Its one complete record and interrupted journal are preserved in Drive and locally.
 

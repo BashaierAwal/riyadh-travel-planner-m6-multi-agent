@@ -1,3 +1,5 @@
+> Historical Gemini protocol. The active OpenAI study follows the [29 November provider amendment](../openai_study/PROTOCOL.md), including its model snapshots, three-second pacing and repetition labels. The rules below remain useful design history; the amendment governs new generation.
+
 # Revised evaluation protocol
 
 **Current scope:** the [29 November amendment](SCOPE_AMENDMENT_2026-11-29.md) sets a 540-attempt Gemini study. Earlier full-grid counts below document the original design; the dated amendment defines which groups must now be completed.

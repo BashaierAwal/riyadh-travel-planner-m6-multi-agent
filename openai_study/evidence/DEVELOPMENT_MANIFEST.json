@@ -1,0 +1,7 @@
+{
+  "scope": "P00 development pilots only; excluded from formal comparisons",
+  "archive_sha256": "87e579365c6dfffde79dacc5a568cf7dae2c3410b699fe8d44cffd8ad673bbbc",
+  "archive_bytes": 44788,
+  "audit": "All three pilots replayed against their saved source snapshots and unchanged data.",
+  "formal_code_commit": null
+}

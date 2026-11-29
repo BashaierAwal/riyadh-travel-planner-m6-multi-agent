@@ -1,3 +1,5 @@
+> The commands below describe the earlier Gemini revision. For the active study, use the [OpenAI instructions](../openai_study/README.md). Existing Gemini evidence remains separate.
+
 # Evaluation updates
 
 This folder addresses the review of the M5 evaluation and prepares a revised M6 comparison. The approved CSVs and the original 20 cases are unchanged. The earlier baseline remains available with its original evidence.

@@ -1,3 +1,9 @@
+# Current provider change — 29 November 2026
+
+The active study has moved to OpenAI and starts a new 540-attempt grid. See the [current status](../STATUS.md) and [provider amendment](../../openai_study/PROTOCOL.md). The reset schedule and partial counts below are historical Gemini evidence. They are not the active queue and are not pooled with the new cohort.
+
+---
+
 # Live resumption — 29 November 2026, 03:18 Riyadh
 
 An immediate guarded retry was requested after the quota stop. The second model passed both synthetic availability checks with HTTP 200, and the next unstarted study attempt, treatment H16 with seed 22, was observed active with three HTTP 200 responses. The generation worker has therefore resumed before the scheduled reset check. No completed failed attempt was retried or replaced. Availability can change, so this observation is not a guarantee that the rest of the batch will finish.

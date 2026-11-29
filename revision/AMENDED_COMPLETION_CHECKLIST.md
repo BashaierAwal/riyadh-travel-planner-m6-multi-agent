@@ -1,3 +1,5 @@
+> Historical Gemini completion checklist. The active OpenAI cohort has its own [completion instructions](../openai_study/README.md). Gemini attempts do not fill the new 540-attempt grid.
+
 # Completing the amended Gemini study
 
 The [29 November amendment](SCOPE_AMENDMENT_2026-11-29.md) defines the selected 540 attempts. Keep original manifests, all saved failures and supplementary attempts intact.
