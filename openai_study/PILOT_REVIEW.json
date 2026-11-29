@@ -5,7 +5,7 @@
     "records": 2,
     "requests": 18,
     "wall_seconds": 52.20313787495252,
-    "cost_usd": null,
+    "cost_usd": 0.0031267499999999998,
     "outcomes": [
       {
         "condition": "baseline",
@@ -22,7 +22,8 @@
           "message": "Model stage request limit reached"
         }
       }
-    ]
+    ],
+    "cost_note": "Observed tokens priced without caching discounts; not an invoice"
   },
   {
     "version": "pilot-v2",
@@ -30,7 +31,7 @@
     "records": 2,
     "requests": 18,
     "wall_seconds": 51.939504708047025,
-    "cost_usd": null,
+    "cost_usd": 0.0032502000000000004,
     "outcomes": [
       {
         "condition": "baseline",
@@ -47,7 +48,8 @@
           "message": "Model stage request limit reached"
         }
       }
-    ]
+    ],
+    "cost_note": "Observed tokens priced without caching discounts; not an invoice"
   },
   {
     "version": "pilot-v3",
@@ -55,7 +57,7 @@
     "records": 2,
     "requests": 17,
     "wall_seconds": 49.77480291691609,
-    "cost_usd": 0.012533600000000002,
+    "cost_usd": 0.0125336,
     "outcomes": [
       {
         "condition": "baseline",
@@ -67,6 +69,7 @@
         "success": true,
         "error": null
       }
-    ]
+    ],
+    "cost_note": "Observed tokens priced without caching discounts; not an invoice"
   }
 ]

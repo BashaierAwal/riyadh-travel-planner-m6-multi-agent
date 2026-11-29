@@ -1,3 +1,5 @@
+> The active review study uses the [OpenAI instructions](openai_study/README.md) and [new notebook](notebooks/M6_OpenAI_Review.ipynb). The experiment below is historical.
+
 **Updated 9 November 2026: formal-v3 completed and verified — 120 live records, 484 HTTP requests. See reports/M6_Report.md for the completed comparison. Earlier incomplete versions are preserved separately.**
 
 # M6 — Riyadh Travel Planner

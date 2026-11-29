@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-11-29T04:39:27.926191+00:00",
+  "version": "main-v1",
+  "completed": 31,
+  "expected": 240,
+  "status": "incomplete",
+  "evidence_mode": "live",
+  "source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+  "passed": 25,
+  "failed": 6,
+  "archive_sha256": "7b9005caceea929a4b0abc990ac9152a7f15c6cf6bad705daa55e6c0e7c0c55f",
+  "archive_bytes": 114252,
+  "numeric_replay": {
+    "tolerance_route_km": 1e-12,
+    "rounding_comparisons": 0,
+    "maximum_difference_km": 0.0,
+    "scope": "Calculated route km only; all hashes, scores and rule decisions exact"
+  },
+  "scope": "Verified progress only; not a complete comparative study"
+}

@@ -21,5 +21,15 @@
     "requirements.txt": "50bd36afe0a4a4950f51db01fddfedc5d16814a1664c8a21a02e7c247b481bda",
     "requirements-gemini.txt": "17a6c00a64cf6071ed0140d8db15a3a8ba031ec1da6c20275c04e66132ba76cf",
     "source/05_M5_Evaluation/baseline_v2_standardized/baseline_v2_implementation_reference.json": "3fcc392c57f8e429204df7c3ec5fe3bc752a84d0d20ad1b0e2a7cd0d42511c0a"
+  },
+  "review_revision": {
+    "generation_source_repository": "BashaierAwal/riyadh-travel-planner-m5-final",
+    "generation_source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+    "provider": "OpenAI",
+    "expected_attempts": 540,
+    "historical_records_pooled": false,
+    "approved_data_changed": false,
+    "original_twenty_cases_changed": false,
+    "protocol": "openai_study/PROTOCOL.md"
   }
 }

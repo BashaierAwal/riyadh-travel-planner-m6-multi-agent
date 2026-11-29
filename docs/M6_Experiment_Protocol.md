@@ -1,3 +1,5 @@
+> Historical experiment protocol. The current review follows the [OpenAI amendment](../openai_study/PROTOCOL.md).
+
 # M6 Experiment Protocol — m6-shared-v1
 
 Formal-v3 completed on 9 November 2026 with 120 records, 60 per condition. The [M6 report](../reports/M6_Report.md) presents the results. The pilot and incomplete formal-v1 and formal-v2 attempts are documented in the [execution incident report](../reports/M6_Execution_Incident.md).

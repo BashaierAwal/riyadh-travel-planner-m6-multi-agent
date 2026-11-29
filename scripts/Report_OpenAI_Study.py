@@ -80,6 +80,8 @@ def resources(directory):
         per_attempt.append({'record':record.parent.name,'case_id':row['case_id'],
             'condition':row['condition'],'repetition':row['seed'],
             'success':row['result']['success'],'http_requests':len(requests),
+            'error_type':error['type'] if error else None,
+            'error_stage':error['stage'] if error else None,
             'conservative_usage_cost_usd':attempt_cost,'requests_without_usage':attempt_missing,
             'wall_seconds':row['system_wall_seconds'],'pacing_seconds':row['pacing_wait_seconds'],
             'wall_minus_pacing_seconds':row['system_wall_seconds']-row['pacing_wait_seconds'],
@@ -120,6 +122,15 @@ def report(root,destination,project=PROJECT):
             value=s[metric];a=value['conditions']['baseline'];b=value['conditions']['treatment']
             paired=value['paired_second_minus_first'];ci=paired['ci95']
             lines.append(f"| {subset} | {metric} | {a['mean']:.2f} ± {a['sd_across_seed_means']:.2f} | {b['mean']:.2f} ± {b['sd_across_seed_means']:.2f} | {paired['mean_difference']:.2f} [{ci[0]:.2f}, {ci[1]:.2f}] |")
+    primary=reports['main-v1']['statistics']['hard']['constraint_pass']
+    delta=primary['paired_second_minus_first'];lo,hi=delta['ci95']
+    if lo>0:
+        interpretation='The interval favours the full team on these hard cases.'
+    elif hi<0:
+        interpretation='The interval favours the generalist on these hard cases.'
+    else:
+        interpretation='The interval includes zero, so these cases do not establish a clear advantage for either system.'
+    lines+=['',f"On H01–H20, the full-team difference was {delta['mean_difference']:.2f} percentage points (95% paired interval {lo:.2f} to {hi:.2f}). {interpretation} This conclusion concerns the complete final-plan checks on this fixed dataset; it does not establish booking feasibility.",'']
     lines+=['','Values are percentages except where indicated. ± is the sample SD of the three repetition means. The API received no seed parameter. Intervals resample paired case averages, keeping all three repetitions together. SD across individual runs and exploratory sign-flip tests are in the JSON.','',
             '## Success on all three repetitions','','| Cases | Generalist | Full team |','|---|---:|---:|']
     for subset,s in reports['main-v1']['statistics'].items():
@@ -136,6 +147,10 @@ def report(root,destination,project=PROJECT):
         lines.append(f"| {label} | {c['baseline']['mean']:.2f}% | {c['treatment']['mean']:.2f}% |")
     lines+=['','## Resource use','','| Grid | HTTP requests | Conservative usage cost, USD | Requests missing usage |','|---|---:|---:|---:|']
     for version,c in costs.items():lines.append(f"| {version} | {c['http_requests']} | {c['conservative_usage_cost_usd']:.4f} | {c['requests_without_usage']} |")
+    lines+=['','| Main H20 system | Mean seconds per attempt | Mean priced usage, USD | Mean repair rounds |','|---|---:|---:|---:|']
+    for condition in ('baseline','treatment'):
+        rows=[r for r in costs['main-v1']['per_attempt'] if r['condition']==condition and r['case_id'].startswith('H')]
+        lines.append(f"| {condition} | {mean(r['wall_seconds'] for r in rows):.2f} | {mean(r['conservative_usage_cost_usd'] for r in rows):.5f} | {mean(r['repair_rounds'] for r in rows):.2f} |")
     lines+=['','Costs use the published snapshot prices and observed token counts, ignoring caching discounts. They exclude development pilots and are not invoices. Requests without usage may still incur cost. Latency includes sequential model work and the fixed pacing; per-attempt wall times are saved.','',
             '## Failures and limitations','','Each grid summary includes exclusive failure counts, all overlapping rule violations, real saved examples and service or request-limit errors. A no-output failure is counted as a failed attempt. Constraint labels describe observed outcomes; component comparisons are needed before attributing them to a design choice.','',
             'Checks use straight-line distances and historical hotel medians. They do not verify road travel, opening hours, live prices or bookings. Only twenty hard cases and three repetitions were tested. Restaurant redistribution permission and the mall source terms still need evidence from the group.','']
@@ -160,6 +175,37 @@ def report(root,destination,project=PROJECT):
         checked=json.loads(repeat_path.read_text())['seed_check']
         lines+=['## Limited repeatability check','',
             f"G01 was run twice with the same OpenAI configuration. Both readable: {checked['both_readable']}; same plan: {checked['same_plan']}. No API seed was sent. This pair is outside the 540 attempts and does not establish general determinism.",'']
+    lines+=['## Failure mechanism and next change','','The following checks use the matched hard cases. Failure labels describe outcomes; the component removals provide the design check.','']
+    fixes={
+        'no_output':'First test a stop rule for repeated identical searches and a bounded handover to the final response. Keep the existing failed attempts unchanged.',
+        'distance':'First test repair logic that replaces the leg causing the largest route excess, using the existing coordinate and nearby-search tools.',
+        'budget':'First test explicit hotel price times nights and category checks when selecting candidates, before assembling a full plan.',
+        'preference':'First test a running count of remaining interest quotas and available slots during activity selection.',
+        'repeated_place':'First test an explicit used-activity list shared across drafting and repairs.',
+        'invented_place':'First test selecting IDs only from the returned candidate set.',
+        'grounding':'First test selecting IDs only from the returned candidate set.'}
+    hard_rows=[r for r in groups['main-v1']['rows'] if r['case_id'].startswith('H')]
+    for condition in ('baseline','treatment'):
+        failed=Counter(r['primary_failure_label'] for r in hard_rows if r['condition']==condition and r['primary_failure_label'])
+        if not failed:continue
+        label,count=failed.most_common(1)[0]
+        lines.append(f"For {condition}, the most common hard-case label was {label}: {count}/60 attempts. "+fixes.get(label,'First inspect the saved invalid fields and test a stricter structured handover.'))
+        if label=='no_output':
+            errors=Counter((r['error_type'],r['error_stage']) for r in costs['main-v1']['per_attempt']
+                           if r['condition']==condition and r['case_id'].startswith('H') and r['error_type'])
+            lines.append('Recorded error stages: '+('; '.join(f'{kind} at {stage}: {n}' for (kind,stage),n in errors.items()) or 'none')+'. A missing required-stage response prevents a final plan; this is a workflow failure rather than a measured distance or budget violation.')
+        lines.append('')
+    full_counts=Counter(r['primary_failure_label'] for r in hard_rows if r['condition']=='treatment' and r['primary_failure_label'])
+    if full_counts:
+        dominant,_=full_counts.most_common(1)[0]
+        for variant in ('without_feasibility','without_repair'):
+            variant_count=sum(r['condition']==variant and r['primary_failure_label']==dominant for r in groups['ablation-v1']['rows'])
+            p=comparisons[variant]['constraint_pass']['paired_second_minus_first'];lo,hi=p['ci95']
+            support=('The full team had higher complete-plan success in this exploratory comparison.' if hi<0 else
+                     'The variant had higher complete-plan success in this exploratory comparison.' if lo>0 else
+                     'The success interval includes zero, so the component explanation remains inconclusive.')
+            lines.append(f"For the team's main label {dominant}, full team: {full_counts[dominant]}/60; {variant}: {variant_count}/60. The variant-minus-full success difference was {p['mean_difference']:.2f} points [{lo:.2f}, {hi:.2f}]. {support} This does not isolate a causal mechanism for every labelled failure.")
+            lines.append('')
     lines+=['Per-attempt costs, measured pacing, repair counts and counts of fixed or introduced rule failures are in `COSTS_AND_REPAIRS.csv`. These rule counts do not include search-grounding errors as additional travel constraints.','']
     (destination/'M6_REVISED_RESULTS.md').write_text('\n'.join(lines))
     return payload['status']
