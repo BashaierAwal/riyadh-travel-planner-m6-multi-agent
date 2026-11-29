@@ -1,0 +1,15 @@
+{
+  "scope": "Saved request-configuration audit, not a performance comparison or proof of seed determinism",
+  "records": 111,
+  "generation_requests": 940,
+  "archive_sha256": "152ddebb85d531b556bf7f3d2a060b9a6a77384a0a9d56e49a4e4e777221af44",
+  "identity_sha256": "a62c4c0b6866761728f26702167c7c199c542bd649ed8c62e9a606ad73493656",
+  "requested_models": {
+    "gemini-3.1-flash-lite": 940
+  },
+  "requested_seed_matches_record": true,
+  "temperature": 0,
+  "max_output_tokens_per_request": 8192,
+  "all_requests_match_registered_settings": true,
+  "server_seed_determinism_claim": false
+}

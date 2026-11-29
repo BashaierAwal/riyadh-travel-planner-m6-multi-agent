@@ -1,3 +1,11 @@
+# Verified checkpoint — 29 November 2026, 02:57 Riyadh
+
+The latest verified backups contain 103 main attempts and 111 second-model attempts. Of these, 196 count toward the amended 540-attempt design; 18 original-case second-model attempts remain supplementary. The selected remainder is 344. Failures are included. Live component-removal attempts may have advanced beyond these backed-up counts.
+
+The second-model group reached a daily quota response after 93 of its required 120 hard-case attempts. Its [111-attempt backup](../evidence/Riyadh_Review_Second_Model_Checkpoint_111.tar.xz) passed native Colab verification and independent Python 3.12 replay with no numerical differences. All 940 generation requests matched the [registered settings](SECOND_MODEL_SETTINGS_CHECK_111.json). The backup retains 42 internal request-limit failures and 31 service failures: 21 HTTP 503, 8 connection/timeouts and 2 daily-quota responses. Published archive SHA256: `afd636344ec42c883e8153b3c1deda2670f9fca0d79a36f1095e858e43178ee7`; original ZIP SHA256: `152ddebb85d531b556bf7f3d2a060b9a6a77384a0a9d56e49a4e4e777221af44`. The compressed archive preserves exactly the original ZIP file contents.
+
+The bounded queue moved to the component-removal group after successful availability checks. A one-time 11:00:30 Riyadh reset-resumption check was installed separately; this is a schedule, not evidence that a later resumption occurred. It depends on the Colab session and Drive connection remaining available. The [execution appendix](PRIORITY_EXECUTION.md) records the controls. Complete selected groups are still required before comparison results. The following entries remain historical checkpoints.
+
 # Verified checkpoint — 29 November 2026, 02:34 Riyadh
 
 The current reduced study requires 540 attempts. Verified backups contain 103 main attempts plus 101 second-model attempts. The latter include 83 hard-case attempts and 18 supplementary original-case attempts. Thus **186 of 540 selected attempts are backed up and verified; 354 remain**. Counts include failures. The live worker may have advanced; only this checkpoint is claimed here.
