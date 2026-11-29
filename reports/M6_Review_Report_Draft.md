@@ -116,3 +116,10 @@ The operational spending guard later recognised only [provider-reported cache di
 
 
 Two original-case attempts, baseline and team G16 repetition 22, failed immediately when a recovery process lacked internet access. Both records remain in the primary denominators and are identified as local setup failures rather than model-planning errors. The twenty hard cases do not include G16. These failures were not silently replaced. The corrected recovery process uses an unpaid connectivity check before starting further attempts.
+
+
+## Completed original-case group and setup sensitivity
+
+The revised G01–G20 group is complete: 120 attempts, including all failures. Final constraint success was 81.67% for the generalist and 83.33% for the full team. The paired difference was 1.67 percentage points, with a 95% interval from 0.00 to 5.00, so it does not establish a clear advantage. Both systems passed all three repetitions on 80% of the cases.
+
+An explicitly post-hoc sensitivity check removes G16 entirely from both conditions, including all three repetitions, because two local setup failures affected its repetition 22. Both systems then have 84.21% success, with a zero paired difference. G16 also contains a separate connection timeout in the generalist repetition 11. This whole-case sensitivity removes those transport effects together; it does not isolate the effect of the two setup failures alone. This extra check leaves every primary record and the 540-attempt plan unchanged. It is not a reason to delete failures. The [complete original-group analysis](../openai_study/progress/original_group/ORIGINAL_GROUP.md) gives all metrics and definitions. The historical M5 V3 baseline remains separate.

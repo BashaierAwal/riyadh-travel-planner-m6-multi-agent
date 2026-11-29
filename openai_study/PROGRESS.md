@@ -16,3 +16,7 @@ All record hashes, journal hashes, scores, tool results and returned model snaps
 Two G16 repetition-22 records failed immediately because a recovery process lacked internet access. They remain in this checkpoint and the primary denominators. The [incident note](evidence/LOCAL_CONNECTIVITY_INCIDENT.json) distinguishes them from planning errors. The recovery process now checks transport access without a key before starting further attempts. A passed network check does not establish account credit or generation availability.
 
 The [first 31-record checkpoint](evidence/main-v1_31.tar.json) remains preserved as history.
+
+## Completed original-case group
+
+The complete 120-attempt G01–G20 group has passed replay. Its [separate group report](progress/original_group/ORIGINAL_GROUP.md) includes mean and SD, paired case-level intervals, pass³ and a clearly labelled post-hoc setup sensitivity check. The primary results keep every record. This group does not establish a clear success advantage on the original cases; the harder-case comparison remains in progress.

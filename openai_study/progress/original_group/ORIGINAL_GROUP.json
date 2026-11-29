@@ -1,0 +1,605 @@
+{
+  "status": "predefined_original_group_complete_and_replayed",
+  "group": "G01-G20",
+  "completed_group_attempts": 120,
+  "required_group_attempts": 120,
+  "whole_study_complete": false,
+  "whole_study_target": 540,
+  "source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "repetition_labels_are_api_seeds": false,
+  "statistics": {
+    "APM": {
+      "metric": "APM",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 85.61116666666666,
+          "sd_across_runs": 34.24452880173864,
+          "seed_means": {
+            "11": 84.0,
+            "22": 87.8335,
+            "33": 85.0
+          },
+          "sd_across_seed_means": 1.9884853741813981
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 88.55566666666667,
+          "sd_across_runs": 30.410583537207014,
+          "seed_means": {
+            "11": 85.0,
+            "22": 87.8335,
+            "33": 92.8335
+          },
+          "sd_across_seed_means": 3.9663678703989795
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 2.9445,
+        "ci95": [
+          -2.5,
+          8.555666666666667
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 0.3710314484275786,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "RBM": {
+      "metric": "RBM",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 86.66666666666667,
+          "sd_across_runs": 34.28033318008816,
+          "seed_means": {
+            "11": 85.0,
+            "22": 90.0,
+            "33": 85.0
+          },
+          "sd_across_seed_means": 2.8867513459481287
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 90.0,
+          "sd_across_runs": 30.253169045376644,
+          "seed_means": {
+            "11": 85.0,
+            "22": 90.0,
+            "33": 95.0
+          },
+          "sd_across_seed_means": 5.0
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 3.3333333333333335,
+        "ci95": [
+          -3.3333333333333335,
+          10.0
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 0.6227188640567971,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "HBM": {
+      "metric": "HBM",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 86.66666666666667,
+          "sd_across_runs": 34.28033318008816,
+          "seed_means": {
+            "11": 85.0,
+            "22": 90.0,
+            "33": 85.0
+          },
+          "sd_across_seed_means": 2.8867513459481287
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 90.0,
+          "sd_across_runs": 30.253169045376644,
+          "seed_means": {
+            "11": 85.0,
+            "22": 90.0,
+            "33": 95.0
+          },
+          "sd_across_seed_means": 5.0
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 3.3333333333333335,
+        "ci95": [
+          -3.3333333333333335,
+          10.0
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 0.6227188640567971,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "IFR": {
+      "metric": "IFR",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 81.66666666666667,
+          "sd_across_runs": 39.02049294994231,
+          "seed_means": {
+            "11": 80.0,
+            "22": 80.0,
+            "33": 85.0
+          },
+          "sd_across_seed_means": 2.8867513459481287,
+          "pass3": 0.8
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 83.33333333333333,
+          "sd_across_runs": 37.58230140014144,
+          "seed_means": {
+            "11": 85.0,
+            "22": 80.0,
+            "33": 85.0
+          },
+          "sd_across_seed_means": 2.8867513459481287,
+          "pass3": 0.8
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 1.6666666666666667,
+        "ci95": [
+          0.0,
+          5.0
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 1.0,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "RTC": {
+      "metric": "RTC",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 97.77777777777777,
+          "sd_across_runs": 13.538904904526452,
+          "seed_means": {
+            "11": 98.33333333333333,
+            "22": 95.0,
+            "33": 100.0
+          },
+          "sd_across_seed_means": 2.5458753860865775
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 96.66666666666667,
+          "sd_across_runs": 18.10203347193925,
+          "seed_means": {
+            "11": 100.0,
+            "22": 90.0,
+            "33": 100.0
+          },
+          "sd_across_seed_means": 5.773502691896257
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": -1.1111111111111107,
+        "ci95": [
+          -4.999999999999999,
+          1.6666666666666672
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 1.0,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "constraint_pass": {
+      "metric": "constraint_pass",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 81.66666666666667,
+          "sd_across_runs": 39.02049294994231,
+          "seed_means": {
+            "11": 80,
+            "22": 80,
+            "33": 85
+          },
+          "sd_across_seed_means": 2.8867513459481287,
+          "pass3": 0.8
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 83.33333333333333,
+          "sd_across_runs": 37.58230140014144,
+          "seed_means": {
+            "11": 85,
+            "22": 80,
+            "33": 85
+          },
+          "sd_across_seed_means": 2.8867513459481287,
+          "pass3": 0.8
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 1.6666666666666667,
+        "ci95": [
+          0.0,
+          5.0
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 1.0,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "violation_count": {
+      "metric": "violation_count",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 0.21666666666666667,
+          "sd_across_runs": 0.49030141772790004,
+          "seed_means": {
+            "11": 0.25,
+            "22": 0.25,
+            "33": 0.15
+          },
+          "sd_across_seed_means": 0.05773502691896258
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 0.2,
+          "sd_across_runs": 0.4801129810537007,
+          "seed_means": {
+            "11": 0.15,
+            "22": 0.25,
+            "33": 0.2
+          },
+          "sd_across_seed_means": 0.05
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": -0.016666666666666656,
+        "ci95": [
+          -0.08333333333333331,
+          0.03333333333333336
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 1.0,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "repair_rounds": {
+      "metric": "repair_rounds",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 0.16666666666666666,
+          "sd_across_runs": 0.668077602989218,
+          "seed_means": {
+            "11": 0.15,
+            "22": 0.35,
+            "33": 0
+          },
+          "sd_across_seed_means": 0.1755942292142123
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 0.26666666666666666,
+          "sd_across_runs": 0.7997174642327565,
+          "seed_means": {
+            "11": 0.1,
+            "22": 0.3,
+            "33": 0.4
+          },
+          "sd_across_seed_means": 0.15275252316519466
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 0.1,
+        "ci95": [
+          -0.033333333333333326,
+          0.2833333333333333
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 0.5009749512524374,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "tool_calls": {
+      "metric": "tool_calls",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 6.75,
+          "sd_across_runs": 4.417319533881014,
+          "seed_means": {
+            "11": 6.85,
+            "22": 7.45,
+            "33": 5.95
+          },
+          "sd_across_seed_means": 0.7549834435270749
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 7.083333333333333,
+          "sd_across_runs": 4.6588413001396605,
+          "seed_means": {
+            "11": 7.35,
+            "22": 5.95,
+            "33": 7.95
+          },
+          "sd_across_seed_means": 1.0263202878893767
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 0.33333333333333354,
+        "ci95": [
+          -0.23333333333333311,
+          0.8666666666666669
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 0.29088545572721364,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "http_requests": {
+      "metric": "http_requests",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 7.816666666666666,
+          "sd_across_runs": 4.8485247334004065,
+          "seed_means": {
+            "11": 7.9,
+            "22": 8.75,
+            "33": 6.8
+          },
+          "sd_across_seed_means": 0.9776672917374978
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 11.45,
+          "sd_across_runs": 5.890023164755461,
+          "seed_means": {
+            "11": 11.4,
+            "22": 10.25,
+            "33": 12.7
+          },
+          "sd_across_seed_means": 1.225765067213126
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 3.6333333333333333,
+        "ci95": [
+          3.2333333333333334,
+          4.016666666666667
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 4.999750012499375e-05,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    },
+    "system_wall_seconds": {
+      "metric": "system_wall_seconds",
+      "conditions": {
+        "baseline": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 26.73994815412831,
+          "sd_across_runs": 20.011397329709407,
+          "seed_means": {
+            "11": 29.20709918549401,
+            "22": 28.756698541535297,
+            "33": 22.256046735355632
+          },
+          "sd_across_seed_means": 3.8896971777984657
+        },
+        "treatment": {
+          "n_runs": 60,
+          "n_cases": 20,
+          "mean": 38.45894500418023,
+          "sd_across_runs": 24.29594339889176,
+          "seed_means": {
+            "11": 41.394499108282616,
+            "22": 32.09732898752554,
+            "33": 41.88500691673253
+          },
+          "sd_across_seed_means": 5.514777260692916
+        }
+      },
+      "paired_second_minus_first": {
+        "n_cases": 20,
+        "mean_difference": 11.718996850051917,
+        "ci95": [
+          8.291818677321427,
+          14.80439107498425
+        ],
+        "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+        "p_value": 4.999750012499375e-05,
+        "test": "Monte Carlo paired sign-flip on case means",
+        "draws": 20000,
+        "random_seed": 683,
+        "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+      }
+    }
+  },
+  "posthoc_setup_sensitivity": {
+    "removed_case": "G16",
+    "removed_attempts": 6,
+    "reason": "Two local recovery connectivity failures affected repetition 22. Exclude all three repetitions from both systems only for this sensitivity check.",
+    "primary_records_removed": false,
+    "statistics": {
+      "IFR": {
+        "metric": "IFR",
+        "conditions": {
+          "baseline": {
+            "n_runs": 57,
+            "n_cases": 19,
+            "mean": 84.21052631578948,
+            "sd_across_runs": 36.78836036909795,
+            "seed_means": {
+              "11": 84.21052631578948,
+              "22": 84.21052631578948,
+              "33": 84.21052631578948
+            },
+            "sd_across_seed_means": 0.0,
+            "pass3": 0.8421052631578947
+          },
+          "treatment": {
+            "n_runs": 57,
+            "n_cases": 19,
+            "mean": 84.21052631578948,
+            "sd_across_runs": 36.78836036909795,
+            "seed_means": {
+              "11": 84.21052631578948,
+              "22": 84.21052631578948,
+              "33": 84.21052631578948
+            },
+            "sd_across_seed_means": 0.0,
+            "pass3": 0.8421052631578947
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 19,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "constraint_pass": {
+        "metric": "constraint_pass",
+        "conditions": {
+          "baseline": {
+            "n_runs": 57,
+            "n_cases": 19,
+            "mean": 84.21052631578948,
+            "sd_across_runs": 36.78836036909795,
+            "seed_means": {
+              "11": 84.21052631578948,
+              "22": 84.21052631578948,
+              "33": 84.21052631578948
+            },
+            "sd_across_seed_means": 0.0,
+            "pass3": 0.8421052631578947
+          },
+          "treatment": {
+            "n_runs": 57,
+            "n_cases": 19,
+            "mean": 84.21052631578948,
+            "sd_across_runs": 36.78836036909795,
+            "seed_means": {
+              "11": 84.21052631578948,
+              "22": 84.21052631578948,
+              "33": 84.21052631578948
+            },
+            "sd_across_seed_means": 0.0,
+            "pass3": 0.8421052631578947
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 19,
+          "mean_difference": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      }
+    },
+    "additional_transport_failure": "Generalist G16 repetition 11 also has a genuine connection timeout; the whole-case check removes all G16 transport effects together."
+  },
+  "primary_failure_counts": {
+    "baseline": {
+      "no_output": 8,
+      "repeated_place": 3
+    },
+    "treatment": {
+      "no_output": 6,
+      "repeated_place": 4
+    }
+  },
+  "numeric_replay": {
+    "tolerance_route_km": 1e-12,
+    "rounding_comparisons": 0,
+    "maximum_difference_km": 0.0,
+    "scope": "Calculated route km only; all hashes, scores and rule decisions exact"
+  }
+}

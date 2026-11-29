@@ -1,0 +1,12 @@
+{
+  "scope": "Complete predefined original G20 group; not the complete 540-attempt study",
+  "records": 120,
+  "source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+  "reproduced_group_report": {
+    "status": "predefined_original_group_complete_and_replayed",
+    "completed_group_attempts": 120,
+    "whole_study_complete": false
+  },
+  "archive_sha256": "5de87094e75803cffff906cad8474377ddec637feeec54a8dfe18e2d86809fc6",
+  "bytes": 340028
+}
