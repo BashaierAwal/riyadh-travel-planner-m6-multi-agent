@@ -62,7 +62,7 @@ The primary outcome is complete-constraint success on H01–H20, including searc
 
 For each condition, the report gives the mean and sample standard deviation of the three repetition means, alongside variation across runs. Pass³ is the share of cases that pass on all three runs. Conditions are compared using one mean paired difference per case, preserving its three repetitions together. The 95% bootstrap interval uses 20,000 case resamples. A two-sided sign-flip test also operates on case means. Secondary outcomes and component-removal comparisons are exploratory.
 
-Per-attempt execution time includes failed runs. Total elapsed time for an attempt, measured scheduled pacing and elapsed time excluding pacing are reported separately. Service checks, cooldowns and daily-quota waits occur between attempts and are logged separately; they are outside the measured time for an individual attempt. Time excluding pacing still includes network, tool and local processing. Cost estimates use dated official prices for the exact model and observed billable tokens, including thinking tokens where reported. List-price estimates remain separate from actual billing. Separate service-readiness requests are logged as operational overhead and excluded from individual planning-case costs. Cost and speed are interpreted alongside success, since an early failure can consume less time or fewer tokens.
+Per-attempt execution time includes failed runs. Total elapsed time for an attempt, measured scheduled pacing and elapsed time excluding pacing are reported separately. Service checks, cooldowns and daily-quota waits occur between attempts and are logged separately; they are outside the measured time for an individual attempt. Time excluding pacing still includes network, tool and local processing. Cost estimates use the exact model snapshot and observed input and output tokens at the [listed prices](../openai_study/PROTOCOL.md#listed-token-prices). Caching discounts are ignored for the conservative estimate. List-price estimates remain separate from actual billing. Separate service-readiness requests are logged as operational overhead and excluded from individual planning-case costs. Cost and speed are interpreted alongside success, since an early failure can consume less time or fewer tokens.
 
 ## Failure interpretation and limits
 
@@ -103,3 +103,8 @@ The source pages below were checked on 27 November 2026. They identify the upstr
 The unknown restaurant licence and conflicting shopping-source terms remain unresolved. The [source record](../revision/DATA_SOURCES.md) documents these limits. Public availability alone does not grant permission to redistribute a dataset.
 
 The active OpenAI study requires 540 fresh attempts. Earlier Gemini attempts remain historical evidence and are not pooled into this target. Secondary conclusions concern H01–H20 only.
+
+
+## Operational interruptions
+
+A connection timeout stopped the first session after 43 attempts at 07:45 Riyadh on 29 November. It resumed at 19:44 Riyadh after inspection. This pause is separate from the measured time of an individual planning attempt. A bounded continuation process now waits after eligible temporary connection errors and moves to unstarted attempts. Completed failures are never replaced. Account, spending and evidence errors still stop for review. See the [connection recovery appendix](../openai_study/CONNECTION_RECOVERY.md).

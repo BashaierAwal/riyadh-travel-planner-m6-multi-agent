@@ -1,5 +1,6 @@
 """Independent cross-platform replay; raw hashes and rule decisions stay exact."""
 import argparse
+import json
 from pathlib import Path
 import sys
 
@@ -10,6 +11,15 @@ from scripts.Verify_Study_Replay import RouteComparison
 
 
 def _replay(operation,directory,project):
+    for path in Path(directory).glob('*/events.jsonl'):
+        if not (path.parent/'record.sha256').exists():continue
+        events=[json.loads(line) for line in path.read_text().splitlines()]
+        requested={e['number']:e['model'] for e in events if e['kind']=='http_request'}
+        for event in events:
+            if event['kind']=='http_response' and event['status']==200:
+                returned=event.get('body',{}).get('model')
+                if returned is not None and returned!=requested[event['number']]:
+                    raise ValueError('Returned provider model differs from the requested snapshot')
     comparison=RouteComparison()
     original_evaluate,original_tools=verify.evaluate,verify.Tools
     class ComparedDict(dict):

@@ -1,0 +1,69 @@
+"""Operational continuation of unstarted attempts, never a retry of a saved result."""
+from pathlib import Path
+from datetime import datetime, timezone
+import fcntl
+import json
+import os
+import subprocess
+import time
+
+BASE=Path(__file__).resolve().parent
+OUTPUT=BASE/'openai_runs/formal'
+lock=(OUTPUT/'continuation.lock').open('a')
+fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+
+
+def log(event):
+    event={'time_utc':datetime.now(timezone.utc).isoformat(),**event}
+    with (OUTPUT/'continuation.jsonl').open('a') as stream:
+        stream.write(json.dumps(event)+'\n');stream.flush();os.fsync(stream.fileno())
+    print(json.dumps(event),flush=True)
+
+
+def completed():
+    return len(list(OUTPUT.glob('*-v1/*/record.sha256')))-len(list((OUTPUT/'repeatability-v1').glob('*/record.sha256')))
+
+
+def eligible_error(error):
+    if error.get('type')!='ServiceError':return False
+    if error.get('status') in (408,500,502,503,504):return True
+    return (error.get('status') is None and
+            error.get('message')=='Connection or timeout failure; batch stopped')
+
+
+total_stops=0;consecutive=0;previous=completed();seen=set()
+log({'kind':'continuation_attached','completed_formal':previous,'max_stops':12,'max_consecutive':3,
+     'wait_seconds':60,'eligible_errors':'connection/timeout or HTTP 408/500/502/503/504 only',
+     'saved_failures_retried':False})
+while True:
+    status=json.loads((OUTPUT/'STATUS.json').read_text())
+    state=status['state']
+    if state=='running':
+        time.sleep(15);continue
+    if state=='all_540_complete':
+        log({'kind':'study_complete','completed_formal':completed()});break
+    error=status.get('error') or {}
+    stop_id=status.get('updated')
+    if stop_id in seen:
+        log({'kind':'inspection_required','reason':'Worker did not begin a new session'});break
+    seen.add(stop_id)
+    eligible=(state=='stopped_for_service_or_spending_limit' and eligible_error(error))
+    if not eligible:
+        log({'kind':'inspection_required','state':state,'error':error});break
+    count=completed();consecutive=consecutive+1 if count-previous<=1 else 1;total_stops+=1
+    if total_stops>=12 or consecutive>=3:
+        log({'kind':'inspection_required','reason':'Bounded service-stop limit reached',
+             'total_stops':total_stops,'consecutive_stops':consecutive,'error':error});break
+    log({'kind':'wait_before_unstarted_attempt','completed_formal':count,'error':error,
+         'total_stops':total_stops,'consecutive_stops':consecutive,'wait_seconds':60})
+    time.sleep(60)
+    if (OUTPUT/'STOP_AFTER_RECORD').exists():
+        log({'kind':'inspection_required','reason':'Manual stop file is present'});break
+    previous=count
+    result=subprocess.run([str(BASE/'env/bin/python'),str(BASE/'start_openai_study.py')],
+                          capture_output=True,text=True)
+    if result.returncode:
+        log({'kind':'inspection_required','reason':'Worker restart was refused',
+             'details':result.stdout+result.stderr});break
+    log({'kind':'continued_unstarted_attempt','completed_formal':count})
+    time.sleep(2)

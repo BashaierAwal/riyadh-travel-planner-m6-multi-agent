@@ -26,3 +26,15 @@ Analysis keeps each case's three repetitions together. Report G20, H20 and combi
 Dataset permission questions remain open until the group provides evidence for the restaurant data and clarifies the mall dataset terms. Test completion does not resolve that item.
 
 Sources: [function calling](https://developers.openai.com/api/docs/guides/function-calling), [model retirement dates](https://developers.openai.com/api/docs/deprecations), [4o mini](https://developers.openai.com/api/docs/models/gpt-4o-mini), [4.1 mini](https://developers.openai.com/api/docs/models/gpt-4.1-mini).
+
+## Listed token prices
+
+Prices checked on 29 November 2026, in USD per one million tokens:
+
+| Snapshot | Input | Output |
+|---|---:|---:|
+| gpt-4.1-mini-2025-04-14 | 0.40 | 1.60 |
+| gpt-4o-mini-2024-07-18 | 0.15 | 0.60 |
+| gpt-4.1-2025-04-14 | 2.00 | 8.00 |
+
+Estimates ignore caching discounts and retain missing usage as unknown. These are usage-based estimates, not invoices. The [connection recovery appendix](CONNECTION_RECOVERY.md) records the operational continuation policy; it does not change generation settings.
