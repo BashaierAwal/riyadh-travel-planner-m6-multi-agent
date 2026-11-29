@@ -1,0 +1,29 @@
+"""Use only reported cache discounts; preserve the original request ledger."""
+from openai_study.provider import DollarLedger, PRICES
+from revision.provider import BudgetError
+
+CACHED_INPUT_PRICES={'gpt-4.1-mini-2025-04-14':0.10,
+                     'gpt-4o-mini-2024-07-18':0.075,
+                     'gpt-4.1-2025-04-14':0.50}
+
+
+def amounts(rows):
+    gross=0.;savings=0.
+    for row in rows:
+        known=row.get('observed_usd')
+        gross+=row['reserved_usd'] if known is None else known
+        if known is None:continue
+        usage=row.get('usage') or {}
+        count=(usage.get('input_tokens_details') or {}).get('cached_tokens',0)
+        total=usage.get('input_tokens')
+        if type(count) is not int or type(total) is not int or not 0<=count<=total:
+            raise BudgetError('Study dollar cap requires review of invalid cached-token usage')
+        savings+=count*(PRICES[row['model']][0]-CACHED_INPUT_PRICES[row['model']])/1e6
+    return {'uncached_estimate_usd':gross,'reported_cache_discount_usd':savings,
+            'cash_guard_estimate_usd':gross-savings}
+
+
+class CashLedger(DollarLedger):
+    @property
+    def used(self):
+        return amounts(self.rows)['cash_guard_estimate_usd']

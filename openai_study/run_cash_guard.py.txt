@@ -1,0 +1,13 @@
+"""Run the unchanged study with a cash guard that recognises reported caching."""
+from pathlib import Path
+import sys
+
+BASE=Path(__file__).resolve().parent
+sys.path.insert(0,str(BASE/'openai_project'))
+from cash_guard import CashLedger
+from openai_study import controller
+
+# This replaces the operational accounting dependency only. All frozen model,
+# tool, workflow, scoring and journaling functions remain unchanged.
+controller.DollarLedger=CashLedger
+controller.main()

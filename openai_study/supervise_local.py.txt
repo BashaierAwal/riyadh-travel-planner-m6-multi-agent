@@ -5,7 +5,10 @@ import fcntl
 import json
 import os
 import subprocess
+import sys
 import time
+import urllib.request
+import urllib.error
 
 BASE=Path(__file__).resolve().parent
 OUTPUT=BASE/'openai_runs/formal'
@@ -31,10 +34,32 @@ def eligible_error(error):
             error.get('message')=='Connection or timeout failure; batch stopped')
 
 
+def network_ready():
+    # No key and no model generation: this tests transport access only.
+    try:
+        with urllib.request.urlopen('https://api.openai.com/v1/models',timeout=15) as response:
+            return True,{'http_status':response.status}
+    except urllib.error.HTTPError as error:
+        return error.code==401,{'http_status':error.code}
+    except (urllib.error.URLError,TimeoutError,OSError) as error:
+        return False,{'error_type':type(error).__name__,'detail':str(getattr(error,'reason',error))}
+
+
+def check_network():
+    for number in range(1,4):
+        ready,detail=network_ready()
+        log({'kind':'unpaid_network_check','ready':ready,'check':number,**detail})
+        if ready:return True
+        if number<3:time.sleep(60)
+    return False
+
+
 total_stops=0;consecutive=0;previous=completed();seen=set()
 log({'kind':'continuation_attached','completed_formal':previous,'max_stops':12,'max_consecutive':3,
      'wait_seconds':60,'eligible_errors':'connection/timeout or HTTP 408/500/502/503/504 only',
      'saved_failures_retried':False})
+if not check_network():
+    log({'kind':'inspection_required','reason':'Recovery process has no usable internet access'});sys.exit(0)
 while True:
     status=json.loads((OUTPUT/'STATUS.json').read_text())
     state=status['state']
@@ -59,6 +84,8 @@ while True:
     time.sleep(60)
     if (OUTPUT/'STOP_AFTER_RECORD').exists():
         log({'kind':'inspection_required','reason':'Manual stop file is present'});break
+    if not check_network():
+        log({'kind':'inspection_required','reason':'Internet access is unavailable; no new formal attempt was started'});break
     previous=count
     result=subprocess.run([str(BASE/'env/bin/python'),str(BASE/'start_openai_study.py')],
                           capture_output=True,text=True)

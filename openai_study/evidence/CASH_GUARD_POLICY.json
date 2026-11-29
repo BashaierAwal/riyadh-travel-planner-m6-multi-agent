@@ -1,0 +1,17 @@
+{
+  "scope": "Accounting only; frozen generation remains unchanged",
+  "cash_cap_usd": 4.5,
+  "approved_credit_usd": 5,
+  "reported_discounts_only": true,
+  "unknown_usage_retains_full_reservation": true,
+  "generation_source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+  "recorded_ledger_rows_before_transition": 872,
+  "ledger_before_transition_sha256": "e29d523e683cd18b92ff86655ca000afe4f8615c04274c897dacc3325e5d1e30",
+  "cash_guard_source_sha256": "bb026ac67da3bc0b96587cbb29f45e6e0421e42cb44a02c9228926f2361cb534",
+  "runner_source_sha256": "8556a914d0ae8ea11d8168a4e2ee9cad524213a70c054c53235e316f42befef4",
+  "preserved_record_count": 83,
+  "preserved_formal_attempts": 81,
+  "separate_repeatability_attempts": 2,
+  "prior_accounting_rows_verified_unchanged": true,
+  "resumed_at_utc": "2026-11-29T17:06:15.662998+00:00"
+}

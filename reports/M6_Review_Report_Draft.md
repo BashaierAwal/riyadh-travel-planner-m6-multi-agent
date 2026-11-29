@@ -26,6 +26,8 @@ After the initial plan, both systems receive deterministic feedback. The single 
 
 The shared execution policy uses temperature zero, three repetitions labelled 11, 22 and 33, an 8,192-output-token ceiling, a sixty-second timeout and at least three seconds between HTTP request starts. The Responses API receives no seed parameter; the labels identify repetitions. There are no hidden provider retries. Every completed failed record remains in the results. An intermediate draft cannot replace a missing final answer.
 
+The systems share tools and stage/global request ceilings, but this is not a fixed equal-token experiment. The team may use more calls because of its handovers and specialist reviews. Success therefore needs to be read alongside actual calls, time and cost; a performance gain would not by itself isolate specialisation from additional computation.
+
 ## Original M5 baseline
 
 The original M5 V3 evidence was rechecked for all sixty records: twenty original requests and three repetitions. Its saved scores are shown here as historical context. The revised baseline has different tools and a repair policy, so these records are not pooled with it or used as its paired comparison. V2 evidence is not used for the baseline claims below.
@@ -108,3 +110,9 @@ The active OpenAI study requires 540 fresh attempts. Earlier Gemini attempts rem
 ## Operational interruptions
 
 A connection timeout stopped the first session after 43 attempts at 07:45 Riyadh on 29 November. It resumed at 19:44 Riyadh after inspection. This pause is separate from the measured time of an individual planning attempt. A bounded continuation process now waits after eligible temporary connection errors and moves to unstarted attempts. Completed failures are never replaced. Account, spending and evidence errors still stop for review. See the [connection recovery appendix](../openai_study/CONNECTION_RECOVERY.md).
+
+
+The operational spending guard later recognised only [provider-reported cache discounts](../openai_study/CASH_GUARD.md), keeping the same $4.50 cash ceiling. The original accounting rows and all scientific records were preserved. Research cost tables retain uncached price estimates for comparison; they remain separate from the cash estimate and actual billing.
+
+
+Two original-case attempts, baseline and team G16 repetition 22, failed immediately when a recovery process lacked internet access. Both records remain in the primary denominators and are identified as local setup failures rather than model-planning errors. The twenty hard cases do not include G16. These failures were not silently replaced. The corrected recovery process uses an unpaid connectivity check before starting further attempts.

@@ -1,0 +1,14 @@
+{
+  "scope": "Operational setup incident; no saved result is replaced",
+  "version": "main-v1",
+  "affected_records": [
+    "baseline_G16_seed22_repeat1",
+    "treatment_G16_seed22_repeat1"
+  ],
+  "cause": "Recovery was launched without internet access. Both attempts failed immediately with URLError.",
+  "evidence": "Attempts lasted about 0.04 seconds; the restricted process could not resolve api.openai.com, while the approved internet-enabled process reached the API and returned HTTP 401 without a key.",
+  "classification": "Local connectivity setup failure, not a measured planning-rule failure",
+  "retained_in_primary_denominators": true,
+  "failed_attempts_retried": false,
+  "prevention": "Recovery must have approved internet access and pass an unpaid connectivity check before starting unstarted formal attempts."
+}

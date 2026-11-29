@@ -1,6 +1,6 @@
 ## Current review study
 
-The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). Generation and final analysis are not yet complete. A [verified 31-attempt checkpoint](openai_study/PROGRESS.md) is available. Dataset permission questions remain open.
+The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). Generation and final analysis are not yet complete. A [verified 106-attempt checkpoint](openai_study/PROGRESS.md) is available. Dataset permission questions remain open.
 
 # M6 review revision
 
