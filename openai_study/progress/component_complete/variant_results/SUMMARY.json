@@ -1,0 +1,1210 @@
+{
+  "status": "complete",
+  "evidence_mode": "live",
+  "study": "ablation",
+  "expected": 120,
+  "completed": 120,
+  "interrupted": [],
+  "missing": [],
+  "identity": {
+    "version": "ablation-v1",
+    "policy": "openai-shared-policy-v1",
+    "provider": "OpenAI",
+    "api": "Responses",
+    "study": "ablation",
+    "evidence_mode": "live",
+    "code_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "coordinator_model": null,
+    "temperature": 0,
+    "max_output_tokens_per_request": 8192,
+    "max_repairs": 3,
+    "http_per_record": 60,
+    "pacing_seconds": 3,
+    "timeout_seconds": 60,
+    "retries": 0,
+    "seed_parameter_sent": false,
+    "repeat_labels": [
+      11,
+      22,
+      33
+    ],
+    "cases": [
+      {
+        "case_id": "H01",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      {
+        "case_id": "H02",
+        "trip_duration": 2,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H03",
+        "trip_duration": 2,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H04",
+        "trip_duration": 3,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Shopping": 3,
+            "Entertainment": 3
+          }
+        }
+      },
+      {
+        "case_id": "H05",
+        "trip_duration": 1,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Culture & History": 1,
+            "Shopping": 1
+          }
+        }
+      },
+      {
+        "case_id": "H06",
+        "trip_duration": 2,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Culture & History": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H07",
+        "trip_duration": 2,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Culture & History": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H08",
+        "trip_duration": 3,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Culture & History": 3,
+            "Shopping": 3
+          }
+        }
+      },
+      {
+        "case_id": "H09",
+        "trip_duration": 1,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      {
+        "case_id": "H10",
+        "trip_duration": 2,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H11",
+        "trip_duration": 2,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H12",
+        "trip_duration": 3,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 3,
+            "Entertainment": 3
+          }
+        }
+      },
+      {
+        "case_id": "H13",
+        "trip_duration": 1,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Religious": 1,
+            "Shopping": 1
+          }
+        }
+      },
+      {
+        "case_id": "H14",
+        "trip_duration": 2,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Religious": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H15",
+        "trip_duration": 2,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Religious": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H16",
+        "trip_duration": 3,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Religious": 3,
+            "Shopping": 3
+          }
+        }
+      },
+      {
+        "case_id": "H17",
+        "trip_duration": 1,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      {
+        "case_id": "H18",
+        "trip_duration": 2,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H19",
+        "trip_duration": 2,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H20",
+        "trip_duration": 3,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 3,
+            "Entertainment": 3
+          }
+        }
+      }
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "conditions": [
+      "without_feasibility",
+      "without_repair"
+    ],
+    "dataset_sha256": {
+      "activities": "df5abb1fbb5fe13e0e8f20776fc83f707f2d7bf5e610a36acedb06cffa76d01f",
+      "restaurants": "2f808d6007d026b3c11b38ea9c922560b97920f3da82020b3662b24313c63cbc",
+      "hotels": "910e7b6055b37fd76c0aec254e4e8f5cf9a6028735096a112f512f3c715ae878"
+    },
+    "source_sha256": {
+      "revision/__init__.py": "ad8f1befc2f94f8232dbe80fb30bc7b548a6fedd4cb9f53c665c0c078b3307d0",
+      "revision/analyze_saved.py": "35fd39593bbd986005fe4c6c420df79f6e22d1dbba9b2b3bef941f2bed937693",
+      "revision/build_cases.py": "564d7cae773748a07c888a64983949f04652a90006b4696495d6f424460851e5",
+      "revision/compare.py": "5741f6ce9f316e0c9e4050ff9f910c75e30cecc42247e0c13df241b9724a4b50",
+      "revision/constraints.py": "17e1bb23dfaa3e98589cd62d9fe55aca39218753a92fe91e2fbf7fd2f45ea3c5",
+      "revision/cost.py": "e8b5aa2c5d0e332ee49bceff0def982734ae1a1c7a63c8c573e5c1e4a677265f",
+      "revision/provider.py": "cd70d54857c5e14bfbdbe66160b7fee95ebf797832f754647eebe5ac4414cb32",
+      "revision/run.py": "c99d08f7038ee0be991f9b38357e0ff94826b9f96a375b55b2f5a1c71e8a836a",
+      "revision/statistics.py": "7045c976bad26ce432e76d0168578843fe66213406cfa92bd9cde4dfd790f9b5",
+      "revision/tools.py": "c8496d191db1d5c428dd10ef7b2baeb1116e376fa3942debe0914c530687d026",
+      "revision/verify.py": "4b4cb5c83f31a6750e4bf8b9ac71f1cbba4dae7dabdfc8ce3f60ed5d042b435a",
+      "revision/workflow.py": "7c92ab86784520af0e908a85e591289d931f77aec183d4fe98933b529351df8d",
+      "openai_study/__init__.py": "6dae77b90318a4224d47aa74179f9a7379a3b0090a7e0f2713cfdd54ec59261e",
+      "openai_study/controller.py": "af37c48cfbe708149884be1f91bdb7d475bcef2909a42786a4bf1d08671dca53",
+      "openai_study/provider.py": "67c3fba5923a099ffedf71c47416386d19b54d8ce4b60824cd4ad0cb0becab5c",
+      "openai_study/run.py": "ca8cb377b47b18e824220d1fea0e818ec8bd2db2ce77c75a4a14f66f15ce4c1e",
+      "openai_study/test_provider.py": "57bfe9150617c14cd0af41a3c5f3b3d7dd69d5faa0ad359956848fc1f3354db6",
+      "openai_study/verify.py": "dd63a8012a1872e85bc3899165a06fff0dee27937c06a65bbe6109f7b4cde547",
+      "m5eval/scoring.py": "d2fb4c3985b34c2b8245ac6fed2b6142b050f6b4a3f6002cf1998790fa40180d",
+      "m5eval/__init__.py": "007b773981ab0b88611eb030bb5c6e765030ca3e97fff347167948f32247ffb3"
+    },
+    "python": "3.13.18",
+    "seed_effect_verified": false,
+    "seed_control": "No seed parameter in Responses; 11/22/33 are repeat labels",
+    "ordering": "Case-major, seed-minor; reverse condition order on alternate pairs"
+  },
+  "statistics": {
+    "hard": {
+      "APM": {
+        "metric": "APM",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        }
+      },
+      "RBM": {
+        "metric": "RBM",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        }
+      },
+      "HBM": {
+        "metric": "HBM",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        }
+      },
+      "IFR": {
+        "metric": "IFR",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0,
+            "pass3": 0.35
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257,
+            "pass3": 0.25
+          }
+        }
+      },
+      "RTC": {
+        "metric": "RTC",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 98.88888888888889,
+            "sd_across_runs": 6.034011157313083,
+            "seed_means": {
+              "11": 98.33333333333333,
+              "22": 98.33333333333333,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 0.962250448649379
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 97.22222222222223,
+            "sd_across_runs": 9.290593559510071,
+            "seed_means": {
+              "11": 98.33333333333333,
+              "22": 96.66666666666667,
+              "33": 96.66666666666667
+            },
+            "sd_across_seed_means": 0.9622504486493708
+          }
+        }
+      },
+      "constraint_pass": {
+        "metric": "constraint_pass",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65,
+              "22": 75,
+              "33": 70
+            },
+            "sd_across_seed_means": 5.0,
+            "pass3": 0.35
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 55,
+            "sd_across_runs": 50.169205221354396,
+            "seed_means": {
+              "11": 60,
+              "22": 50,
+              "33": 55
+            },
+            "sd_across_seed_means": 5.0,
+            "pass3": 0.25
+          }
+        }
+      },
+      "violation_count": {
+        "metric": "violation_count",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.3,
+            "sd_across_runs": 0.4621247905424446,
+            "seed_means": {
+              "11": 0.35,
+              "22": 0.25,
+              "33": 0.3
+            },
+            "sd_across_seed_means": 0.04999999999999999
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.7666666666666667,
+            "sd_across_runs": 1.198398177606423,
+            "seed_means": {
+              "11": 0.9,
+              "22": 0.8,
+              "33": 0.6
+            },
+            "sd_across_seed_means": 0.1527525231651947
+          }
+        }
+      },
+      "repair_rounds": {
+        "metric": "repair_rounds",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.3333333333333333,
+            "sd_across_runs": 0.5724365605193374,
+            "seed_means": {
+              "11": 0.35,
+              "22": 0.4,
+              "33": 0.25
+            },
+            "sd_across_seed_means": 0.07637626158259735
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0,
+            "sd_across_runs": 0.0,
+            "seed_means": {
+              "11": 0,
+              "22": 0,
+              "33": 0
+            },
+            "sd_across_seed_means": 0.0
+          }
+        }
+      },
+      "tool_calls": {
+        "metric": "tool_calls",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 10.6,
+            "sd_across_runs": 4.4424760236087915,
+            "seed_means": {
+              "11": 10.6,
+              "22": 10.7,
+              "33": 10.5
+            },
+            "sd_across_seed_means": 0.09999999999999964
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 11.833333333333334,
+            "sd_across_runs": 3.7874308928826124,
+            "seed_means": {
+              "11": 12.95,
+              "22": 10.65,
+              "33": 11.9
+            },
+            "sd_across_seed_means": 1.151448363294391
+          }
+        }
+      },
+      "system_wall_seconds": {
+        "metric": "system_wall_seconds",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 42.60653112221625,
+            "sd_across_runs": 14.305197822672932,
+            "seed_means": {
+              "11": 44.30859368334641,
+              "22": 42.15122036875691,
+              "33": 41.35977931454545
+            },
+            "sd_across_seed_means": 1.5262232658014159
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 47.59234371244481,
+            "sd_across_runs": 13.199057706187897,
+            "seed_means": {
+              "11": 51.49220596670057,
+              "22": 43.79813787914463,
+              "33": 47.48668729148922
+            },
+            "sd_across_seed_means": 3.848122060623014
+          }
+        }
+      }
+    },
+    "combined": {
+      "APM": {
+        "metric": "APM",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        }
+      },
+      "RBM": {
+        "metric": "RBM",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        }
+      },
+      "HBM": {
+        "metric": "HBM",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        }
+      },
+      "IFR": {
+        "metric": "IFR",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70.0,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65.0,
+              "22": 75.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.0,
+            "pass3": 0.35
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 58.333333333333336,
+            "sd_across_runs": 49.71671160112441,
+            "seed_means": {
+              "11": 65.0,
+              "22": 55.0,
+              "33": 55.0
+            },
+            "sd_across_seed_means": 5.773502691896257,
+            "pass3": 0.25
+          }
+        }
+      },
+      "RTC": {
+        "metric": "RTC",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 98.88888888888889,
+            "sd_across_runs": 6.034011157313083,
+            "seed_means": {
+              "11": 98.33333333333333,
+              "22": 98.33333333333333,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 0.962250448649379
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 97.22222222222223,
+            "sd_across_runs": 9.290593559510071,
+            "seed_means": {
+              "11": 98.33333333333333,
+              "22": 96.66666666666667,
+              "33": 96.66666666666667
+            },
+            "sd_across_seed_means": 0.9622504486493708
+          }
+        }
+      },
+      "constraint_pass": {
+        "metric": "constraint_pass",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 70,
+            "sd_across_runs": 46.21247905424446,
+            "seed_means": {
+              "11": 65,
+              "22": 75,
+              "33": 70
+            },
+            "sd_across_seed_means": 5.0,
+            "pass3": 0.35
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 55,
+            "sd_across_runs": 50.169205221354396,
+            "seed_means": {
+              "11": 60,
+              "22": 50,
+              "33": 55
+            },
+            "sd_across_seed_means": 5.0,
+            "pass3": 0.25
+          }
+        }
+      },
+      "violation_count": {
+        "metric": "violation_count",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.3,
+            "sd_across_runs": 0.4621247905424446,
+            "seed_means": {
+              "11": 0.35,
+              "22": 0.25,
+              "33": 0.3
+            },
+            "sd_across_seed_means": 0.04999999999999999
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.7666666666666667,
+            "sd_across_runs": 1.198398177606423,
+            "seed_means": {
+              "11": 0.9,
+              "22": 0.8,
+              "33": 0.6
+            },
+            "sd_across_seed_means": 0.1527525231651947
+          }
+        }
+      },
+      "repair_rounds": {
+        "metric": "repair_rounds",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.3333333333333333,
+            "sd_across_runs": 0.5724365605193374,
+            "seed_means": {
+              "11": 0.35,
+              "22": 0.4,
+              "33": 0.25
+            },
+            "sd_across_seed_means": 0.07637626158259735
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0,
+            "sd_across_runs": 0.0,
+            "seed_means": {
+              "11": 0,
+              "22": 0,
+              "33": 0
+            },
+            "sd_across_seed_means": 0.0
+          }
+        }
+      },
+      "tool_calls": {
+        "metric": "tool_calls",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 10.6,
+            "sd_across_runs": 4.4424760236087915,
+            "seed_means": {
+              "11": 10.6,
+              "22": 10.7,
+              "33": 10.5
+            },
+            "sd_across_seed_means": 0.09999999999999964
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 11.833333333333334,
+            "sd_across_runs": 3.7874308928826124,
+            "seed_means": {
+              "11": 12.95,
+              "22": 10.65,
+              "33": 11.9
+            },
+            "sd_across_seed_means": 1.151448363294391
+          }
+        }
+      },
+      "system_wall_seconds": {
+        "metric": "system_wall_seconds",
+        "conditions": {
+          "without_feasibility": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 42.60653112221625,
+            "sd_across_runs": 14.305197822672932,
+            "seed_means": {
+              "11": 44.30859368334641,
+              "22": 42.15122036875691,
+              "33": 41.35977931454545
+            },
+            "sd_across_seed_means": 1.5262232658014159
+          },
+          "without_repair": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 47.59234371244481,
+            "sd_across_runs": 13.199057706187897,
+            "seed_means": {
+              "11": 51.49220596670057,
+              "22": 43.79813787914463,
+              "33": 47.48668729148922
+            },
+            "sd_across_seed_means": 3.848122060623014
+          }
+        }
+      }
+    }
+  },
+  "failure_counts": {
+    "without_feasibility": {
+      "no_output": 18
+    },
+    "without_repair": {
+      "no_output": 19,
+      "invented_place": 6,
+      "budget": 2
+    }
+  },
+  "failure_examples": {
+    "without_feasibility/no_output": {
+      "record": "without_feasibility_H01_seed11_repeat1",
+      "case": {
+        "case_id": "H01",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      "plan": null,
+      "error": {
+        "type": "ServiceError",
+        "status": null,
+        "stage": "coordinator_plan",
+        "message": "Connection or timeout failure; batch stopped"
+      },
+      "violations": [
+        {
+          "kind": "no_output",
+          "rule": "readable_plan",
+          "detail": "Itinerary must be an object"
+        }
+      ]
+    },
+    "without_repair/no_output": {
+      "record": "without_repair_H01_seed11_repeat1",
+      "case": {
+        "case_id": "H01",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      "plan": null,
+      "error": {
+        "type": "BudgetError",
+        "status": null,
+        "stage": "feasibility",
+        "message": "Model stage request limit reached"
+      },
+      "violations": [
+        {
+          "kind": "no_output",
+          "rule": "readable_plan",
+          "detail": "Itinerary must be an object"
+        }
+      ]
+    },
+    "without_repair/invented_place": {
+      "record": "without_repair_H01_seed33_repeat1",
+      "case": {
+        "case_id": "H01",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      "plan": {
+        "hotel_id": "",
+        "days": []
+      },
+      "error": null,
+      "violations": [
+        {
+          "kind": "invented_place",
+          "rule": "structure_Invalid hotel ID",
+          "detail": "Invalid hotel ID"
+        },
+        {
+          "kind": "structure",
+          "rule": "structure_Incorrect number of days",
+          "detail": "Incorrect number of days"
+        },
+        {
+          "kind": "preference",
+          "rule": "interest_Shopping",
+          "detail": "0 unique slots; 1 required"
+        },
+        {
+          "kind": "preference",
+          "rule": "interest_Entertainment",
+          "detail": "0 unique slots; 1 required"
+        }
+      ]
+    },
+    "without_repair/budget": {
+      "record": "without_repair_H13_seed11_repeat1",
+      "case": {
+        "case_id": "H13",
+        "trip_duration": 1,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Religious": 1,
+            "Shopping": 1
+          }
+        }
+      },
+      "plan": {
+        "hotel_id": "HOT_00015",
+        "days": [
+          {
+            "day": 1,
+            "activities": [
+              "ACT_00962",
+              "ACT_00504"
+            ],
+            "restaurants": [
+              "RES_09884",
+              "RES_08687"
+            ]
+          }
+        ]
+      },
+      "error": null,
+      "violations": [
+        {
+          "kind": "budget",
+          "rule": "hotel_cost",
+          "detail": "401.250 SAR exceeds 350 SAR"
+        },
+        {
+          "kind": "distance",
+          "rule": "route_1",
+          "detail": "39.221 km exceeds 25 km"
+        }
+      ]
+    }
+  },
+  "failure_note": "Exclusive labels use the registered priority order; all labels are retained in the CSV. Labels describe outcomes, not proven causes."
+}

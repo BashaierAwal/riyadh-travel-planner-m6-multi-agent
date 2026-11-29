@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-11-29T20:41:23.016642+00:00",
+  "version": "ablation-v1",
+  "completed": 120,
+  "expected": 120,
+  "status": "complete",
+  "evidence_mode": "live",
+  "source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+  "passed": 75,
+  "failed": 45,
+  "archive_sha256": "d541d4f64efffe28d7736a406c9b4867e842afc3bd7e85e57b473645860e5027",
+  "archive_bytes": 503528,
+  "numeric_replay": {
+    "tolerance_route_km": 1e-12,
+    "rounding_comparisons": 0,
+    "maximum_difference_km": 0.0,
+    "scope": "Calculated route km only; all hashes, scores and rule decisions exact"
+  },
+  "scope": "Verified progress only; not a complete comparative study"
+}

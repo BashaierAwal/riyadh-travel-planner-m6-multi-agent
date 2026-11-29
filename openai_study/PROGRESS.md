@@ -11,7 +11,7 @@ On the hard cases, constraint success was 80.00% for the generalist and 76.67% f
 - [Trace review of stage-limit failures](progress/main_complete/MAIN_STAGE_LIMIT_TRACE.json)
 - [Original-group setup sensitivity](progress/original_group/ORIGINAL_GROUP.md)
 
-The 120 component-removal attempts, 120 second-model attempts and 60 alternate-coordinator attempts remain in progress. The full **540-attempt study is not yet complete**. Main results alone do not establish which component causes an observed failure.
+The [120 component-removal attempts](progress/component_complete/COMPARISON.md) are also complete and verified. The 120 second-model attempts and 60 alternate-coordinator attempts remain in progress. The full **540-attempt study is not yet complete**. Main results alone do not establish which component causes an observed failure.
 
 Most hard-case failures ended without a final response after a role used its twelve-request allowance. Twelve team failures reached this limit in the feasibility role; seven of those included at least one identical repeated tool call. This describes the trace; the matched ablations are needed to check the design explanation. No model prompt or hard case is changed in response to these results.
 

@@ -132,4 +132,8 @@ All 240 matched main attempts have passed evidence replay: forty cases, three re
 On H01–H20, final constraint success was 80.00% ± 8.66 for the generalist and 76.67% ± 5.77 for the full team. The paired team-minus-generalist difference was -3.33 percentage points, with a 95% interval from -15.00 to 8.33. The interval includes zero, so this study does not establish a clear success advantage for either system. Success on all three repetitions was 65.0% and 55.0% respectively. SD describes the three repetition means; no API seed was sent.
 
 The complete main report, per-attempt scores and case-level statistics are saved in the main evidence bundle. Failures remain in every denominator. Secondary results are needed before connecting a common failure to a particular design choice.
+
+### Completed component checks
+
+On the matched hard cases, success was 70.00% without the feasibility role and 55.00% without the outer repair loop, compared with 76.67% for the full team. Variant-minus-full paired differences were −6.67 points (95% interval −20.00 to 6.67) and −21.67 points (−33.33 to −8.33) respectively. The repair result is consistent with the outer loop helping under this policy; the extra feasibility-role contribution remains uncertain. These comparisons are exploratory. The single generalist also has checking and repair, so this does not establish an advantage from adding more agents. The second-model and coordinator comparisons are still running.
 <!-- PRIMARY_PROGRESS_END -->
