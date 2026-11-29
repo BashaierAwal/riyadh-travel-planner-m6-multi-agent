@@ -1,0 +1,34 @@
+{
+  "scope": "Saved request configuration and execution errors only; incomplete component-removal group is not a comparison",
+  "records": 3,
+  "generation_requests": 24,
+  "archive_sha256": "1ba0c0e3c731fde84788b5ab1ac19c9cd78e3f71a9f2f2a9dae3694699e02cca",
+  "identity_sha256": "4f8c6206980e437ae04975ddb385108c5a005ed3641034bfc740fa032c18f55b",
+  "requested_models": {
+    "gemini-3.5-flash-lite": 24
+  },
+  "all_requests_match_registered_settings": true,
+  "requested_seed_matches_record": true,
+  "temperature": 0,
+  "max_output_tokens_per_request": 8192,
+  "errors": [
+    {
+      "record": "without_repair_H01_seed22_repeat1",
+      "error": {
+        "type": "ServiceError",
+        "status": 429,
+        "stage": "feasibility",
+        "message": "Provider returned HTTP 429; batch stopped"
+      }
+    },
+    {
+      "record": "without_feasibility_H01_seed11_repeat1",
+      "error": null
+    },
+    {
+      "record": "without_repair_H01_seed11_repeat1",
+      "error": null
+    }
+  ],
+  "local_replay_numeric_differences": 0
+}

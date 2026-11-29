@@ -1,3 +1,23 @@
+# Current verified status — 29 November 2026, 03:04 Riyadh
+
+**199 of 540 selected attempts are saved, backed up and verified; 341 remain.** Another 18 saved original-case second-model attempts are retained separately. Counts include failures.
+
+| Selected group | Verified saved | Required |
+|---|---:|---:|
+| Main, all forty cases | 103 | 240 |
+| Second model, hard cases | 93 | 120 |
+| Component removals, hard cases | 3 | 120 |
+| Alternative coordinator, hard cases | 0 | 60 |
+| Total | 199 | 540 |
+
+The [three-attempt component-removal backup](../evidence/Riyadh_Review_Ablation_Checkpoint_3.zip) passed native Colab verification and independent Python 3.12 replay with no numerical differences. Its [settings and saved errors](ABLATION_SETTINGS_CHECK_3.json) were checked. ZIP SHA256: `1ba0c0e3c731fde84788b5ab1ac19c9cd78e3f71a9f2f2a9dae3694699e02cca`. The full component-removal group remains incomplete and no component-effect estimate is claimed.
+
+At 03:03 Riyadh, the bounded sequence had finished because of quota responses. The main readiness check returned 429; the second-model and component-removal groups stopped after saved 429 failures; the coordinator readiness checks returned 200 then 429 and started no coordinator attempt. No generation workers remained active and there were no unfinished attempts in the selected grids.
+
+A separate one-time reset checker was observed waiting for 29 November at **11:00:30 Riyadh (08:00:30 UTC)**. It will check conditions before resuming unstarted attempts. It refuses unfinished journals, inspection states and an exhausted local resource cap. This depends on Colab and Drive remaining available; scheduling is not evidence of a future successful run. See [the execution appendix](PRIORITY_EXECUTION.md). The frozen generation source, approved data, cases, models and limits remain unchanged.
+
+## Earlier verified checkpoints
+
 # Verified checkpoint — 29 November 2026, 02:57 Riyadh
 
 The latest verified backups contain 103 main attempts and 111 second-model attempts. Of these, 196 count toward the amended 540-attempt design; 18 original-case second-model attempts remain supplementary. The selected remainder is 344. Failures are included. Live component-removal attempts may have advanced beyond these backed-up counts.
