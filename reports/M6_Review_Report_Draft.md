@@ -123,3 +123,13 @@ Two original-case attempts, baseline and team G16 repetition 22, failed immediat
 The revised G01–G20 group is complete: 120 attempts, including all failures. Final constraint success was 81.67% for the generalist and 83.33% for the full team. The paired difference was 1.67 percentage points, with a 95% interval from 0.00 to 5.00, so it does not establish a clear advantage. Both systems passed all three repetitions on 80% of the cases.
 
 An explicitly post-hoc sensitivity check removes G16 entirely from both conditions, including all three repetitions, because two local setup failures affected its repetition 22. Both systems then have 84.21% success, with a zero paired difference. G16 also contains a separate connection timeout in the generalist repetition 11. This whole-case sensitivity removes those transport effects together; it does not isolate the effect of the two setup failures alone. This extra check leaves every primary record and the 540-attempt plan unchanged. It is not a reason to delete failures. The [complete original-group analysis](../openai_study/progress/original_group/ORIGINAL_GROUP.md) gives all metrics and definitions. The historical M5 V3 baseline remains separate.
+
+<!-- PRIMARY_PROGRESS_START -->
+## Completed main comparison
+
+All 240 matched main attempts have passed evidence replay: forty cases, three repetitions and two systems. This is separate from the original M5 V3 baseline. The component-removal and model comparisons are still being collected, so the full 540-attempt study is not yet complete.
+
+On H01–H20, final constraint success was 80.00% ± 8.66 for the generalist and 76.67% ± 5.77 for the full team. The paired team-minus-generalist difference was -3.33 percentage points, with a 95% interval from -15.00 to 8.33. The interval includes zero, so this study does not establish a clear success advantage for either system. Success on all three repetitions was 65.0% and 55.0% respectively. SD describes the three repetition means; no API seed was sent.
+
+The complete main report, per-attempt scores and case-level statistics are saved in the main evidence bundle. Failures remain in every denominator. Secondary results are needed before connecting a common failure to a particular design choice.
+<!-- PRIMARY_PROGRESS_END -->

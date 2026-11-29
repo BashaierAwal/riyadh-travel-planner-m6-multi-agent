@@ -1,0 +1,2189 @@
+{
+  "status": "complete",
+  "evidence_mode": "live",
+  "study": "main",
+  "expected": 240,
+  "completed": 240,
+  "interrupted": [],
+  "missing": [],
+  "identity": {
+    "version": "main-v1",
+    "policy": "openai-shared-policy-v1",
+    "provider": "OpenAI",
+    "api": "Responses",
+    "study": "main",
+    "evidence_mode": "live",
+    "code_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "coordinator_model": null,
+    "temperature": 0,
+    "max_output_tokens_per_request": 8192,
+    "max_repairs": 3,
+    "http_per_record": 60,
+    "pacing_seconds": 3,
+    "timeout_seconds": 60,
+    "retries": 0,
+    "seed_parameter_sent": false,
+    "repeat_labels": [
+      11,
+      22,
+      33
+    ],
+    "cases": [
+      {
+        "case_id": "G01",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping"
+        ],
+        "budget_level": "Low"
+      },
+      {
+        "case_id": "G02",
+        "trip_duration": 2,
+        "interests": [
+          "Entertainment"
+        ],
+        "budget_level": "Medium"
+      },
+      {
+        "case_id": "G03",
+        "trip_duration": 3,
+        "interests": [
+          "Culture & History"
+        ],
+        "budget_level": "High"
+      },
+      {
+        "case_id": "G04",
+        "trip_duration": 4,
+        "interests": [
+          "Nature & Outdoors"
+        ],
+        "budget_level": "Low"
+      },
+      {
+        "case_id": "G05",
+        "trip_duration": 5,
+        "interests": [
+          "Religious"
+        ],
+        "budget_level": "Medium"
+      },
+      {
+        "case_id": "G06",
+        "trip_duration": 1,
+        "interests": [
+          "Sports"
+        ],
+        "budget_level": "High"
+      },
+      {
+        "case_id": "G07",
+        "trip_duration": 2,
+        "interests": [
+          "Landmarks & Sightseeing"
+        ],
+        "budget_level": "Low"
+      },
+      {
+        "case_id": "G08",
+        "trip_duration": 3,
+        "interests": [
+          "Sports"
+        ],
+        "budget_level": "Medium"
+      },
+      {
+        "case_id": "G09",
+        "trip_duration": 4,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "High"
+      },
+      {
+        "case_id": "G10",
+        "trip_duration": 5,
+        "interests": [
+          "Culture & History",
+          "Religious"
+        ],
+        "budget_level": "Low"
+      },
+      {
+        "case_id": "G11",
+        "trip_duration": 1,
+        "interests": [
+          "Nature & Outdoors",
+          "Sports"
+        ],
+        "budget_level": "Medium"
+      },
+      {
+        "case_id": "G12",
+        "trip_duration": 2,
+        "interests": [
+          "Shopping",
+          "Landmarks & Sightseeing"
+        ],
+        "budget_level": "High"
+      },
+      {
+        "case_id": "G13",
+        "trip_duration": 3,
+        "interests": [
+          "Entertainment",
+          "Culture & History"
+        ],
+        "budget_level": "Low"
+      },
+      {
+        "case_id": "G14",
+        "trip_duration": 4,
+        "interests": [
+          "Religious",
+          "Nature & Outdoors"
+        ],
+        "budget_level": "Medium"
+      },
+      {
+        "case_id": "G15",
+        "trip_duration": 5,
+        "interests": [
+          "Sports",
+          "Landmarks & Sightseeing"
+        ],
+        "budget_level": "High"
+      },
+      {
+        "case_id": "G16",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping",
+          "Culture & History",
+          "Sports"
+        ],
+        "budget_level": "Low"
+      },
+      {
+        "case_id": "G17",
+        "trip_duration": 2,
+        "interests": [
+          "Entertainment",
+          "Religious",
+          "Nature & Outdoors"
+        ],
+        "budget_level": "Medium"
+      },
+      {
+        "case_id": "G18",
+        "trip_duration": 3,
+        "interests": [
+          "Shopping",
+          "Entertainment",
+          "Landmarks & Sightseeing"
+        ],
+        "budget_level": "High"
+      },
+      {
+        "case_id": "G19",
+        "trip_duration": 4,
+        "interests": [
+          "Culture & History",
+          "Religious",
+          "Sports"
+        ],
+        "budget_level": "Low"
+      },
+      {
+        "case_id": "G20",
+        "trip_duration": 5,
+        "interests": [
+          "Shopping",
+          "Entertainment",
+          "Nature & Outdoors"
+        ],
+        "budget_level": "Medium"
+      },
+      {
+        "case_id": "H01",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      {
+        "case_id": "H02",
+        "trip_duration": 2,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H03",
+        "trip_duration": 2,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H04",
+        "trip_duration": 3,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Shopping": 3,
+            "Entertainment": 3
+          }
+        }
+      },
+      {
+        "case_id": "H05",
+        "trip_duration": 1,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Culture & History": 1,
+            "Shopping": 1
+          }
+        }
+      },
+      {
+        "case_id": "H06",
+        "trip_duration": 2,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Culture & History": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H07",
+        "trip_duration": 2,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Culture & History": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H08",
+        "trip_duration": 3,
+        "interests": [
+          "Culture & History",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Culture & History": 3,
+            "Shopping": 3
+          }
+        }
+      },
+      {
+        "case_id": "H09",
+        "trip_duration": 1,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      {
+        "case_id": "H10",
+        "trip_duration": 2,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H11",
+        "trip_duration": 2,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H12",
+        "trip_duration": 3,
+        "interests": [
+          "Nature & Outdoors",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Nature & Outdoors": 3,
+            "Entertainment": 3
+          }
+        }
+      },
+      {
+        "case_id": "H13",
+        "trip_duration": 1,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Religious": 1,
+            "Shopping": 1
+          }
+        }
+      },
+      {
+        "case_id": "H14",
+        "trip_duration": 2,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Religious": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H15",
+        "trip_duration": 2,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Religious": 2,
+            "Shopping": 2
+          }
+        }
+      },
+      {
+        "case_id": "H16",
+        "trip_duration": 3,
+        "interests": [
+          "Religious",
+          "Shopping"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Religious": 3,
+            "Shopping": 3
+          }
+        }
+      },
+      {
+        "case_id": "H17",
+        "trip_duration": 1,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      {
+        "case_id": "H18",
+        "trip_duration": 2,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "Medium",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 750,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H19",
+        "trip_duration": 2,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "High",
+        "constraints": {
+          "max_km_per_day": 50,
+          "hotel_cap_sar": 1400,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 2,
+            "Entertainment": 2
+          }
+        }
+      },
+      {
+        "case_id": "H20",
+        "trip_duration": 3,
+        "interests": [
+          "Landmarks & Sightseeing",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 40,
+          "hotel_cap_sar": 900,
+          "nights": 2,
+          "minimum_interest_slots": {
+            "Landmarks & Sightseeing": 3,
+            "Entertainment": 3
+          }
+        }
+      }
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "conditions": [
+      "baseline",
+      "treatment"
+    ],
+    "dataset_sha256": {
+      "activities": "df5abb1fbb5fe13e0e8f20776fc83f707f2d7bf5e610a36acedb06cffa76d01f",
+      "restaurants": "2f808d6007d026b3c11b38ea9c922560b97920f3da82020b3662b24313c63cbc",
+      "hotels": "910e7b6055b37fd76c0aec254e4e8f5cf9a6028735096a112f512f3c715ae878"
+    },
+    "source_sha256": {
+      "revision/__init__.py": "ad8f1befc2f94f8232dbe80fb30bc7b548a6fedd4cb9f53c665c0c078b3307d0",
+      "revision/analyze_saved.py": "35fd39593bbd986005fe4c6c420df79f6e22d1dbba9b2b3bef941f2bed937693",
+      "revision/build_cases.py": "564d7cae773748a07c888a64983949f04652a90006b4696495d6f424460851e5",
+      "revision/compare.py": "5741f6ce9f316e0c9e4050ff9f910c75e30cecc42247e0c13df241b9724a4b50",
+      "revision/constraints.py": "17e1bb23dfaa3e98589cd62d9fe55aca39218753a92fe91e2fbf7fd2f45ea3c5",
+      "revision/cost.py": "e8b5aa2c5d0e332ee49bceff0def982734ae1a1c7a63c8c573e5c1e4a677265f",
+      "revision/provider.py": "cd70d54857c5e14bfbdbe66160b7fee95ebf797832f754647eebe5ac4414cb32",
+      "revision/run.py": "c99d08f7038ee0be991f9b38357e0ff94826b9f96a375b55b2f5a1c71e8a836a",
+      "revision/statistics.py": "7045c976bad26ce432e76d0168578843fe66213406cfa92bd9cde4dfd790f9b5",
+      "revision/tools.py": "c8496d191db1d5c428dd10ef7b2baeb1116e376fa3942debe0914c530687d026",
+      "revision/verify.py": "4b4cb5c83f31a6750e4bf8b9ac71f1cbba4dae7dabdfc8ce3f60ed5d042b435a",
+      "revision/workflow.py": "7c92ab86784520af0e908a85e591289d931f77aec183d4fe98933b529351df8d",
+      "openai_study/__init__.py": "6dae77b90318a4224d47aa74179f9a7379a3b0090a7e0f2713cfdd54ec59261e",
+      "openai_study/controller.py": "af37c48cfbe708149884be1f91bdb7d475bcef2909a42786a4bf1d08671dca53",
+      "openai_study/provider.py": "67c3fba5923a099ffedf71c47416386d19b54d8ce4b60824cd4ad0cb0becab5c",
+      "openai_study/run.py": "ca8cb377b47b18e824220d1fea0e818ec8bd2db2ce77c75a4a14f66f15ce4c1e",
+      "openai_study/test_provider.py": "57bfe9150617c14cd0af41a3c5f3b3d7dd69d5faa0ad359956848fc1f3354db6",
+      "openai_study/verify.py": "dd63a8012a1872e85bc3899165a06fff0dee27937c06a65bbe6109f7b4cde547",
+      "m5eval/scoring.py": "d2fb4c3985b34c2b8245ac6fed2b6142b050f6b4a3f6002cf1998790fa40180d",
+      "m5eval/__init__.py": "007b773981ab0b88611eb030bb5c6e765030ca3e97fff347167948f32247ffb3"
+    },
+    "python": "3.13.18",
+    "seed_effect_verified": false,
+    "seed_control": "No seed parameter in Responses; 11/22/33 are repeat labels",
+    "ordering": "Case-major, seed-minor; reverse condition order on alternate pairs"
+  },
+  "statistics": {
+    "original": {
+      "APM": {
+        "metric": "APM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 85.61116666666666,
+            "sd_across_runs": 34.24452880173864,
+            "seed_means": {
+              "11": 84.0,
+              "22": 87.8335,
+              "33": 85.0
+            },
+            "sd_across_seed_means": 1.9884853741813981
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 88.55566666666667,
+            "sd_across_runs": 30.410583537207014,
+            "seed_means": {
+              "11": 85.0,
+              "22": 87.8335,
+              "33": 92.8335
+            },
+            "sd_across_seed_means": 3.9663678703989795
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 2.9445,
+          "ci95": [
+            -2.5,
+            8.555666666666667
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.3710314484275786,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "RBM": {
+        "metric": "RBM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 86.66666666666667,
+            "sd_across_runs": 34.28033318008816,
+            "seed_means": {
+              "11": 85.0,
+              "22": 90.0,
+              "33": 85.0
+            },
+            "sd_across_seed_means": 2.8867513459481287
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 90.0,
+            "sd_across_runs": 30.253169045376644,
+            "seed_means": {
+              "11": 85.0,
+              "22": 90.0,
+              "33": 95.0
+            },
+            "sd_across_seed_means": 5.0
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 3.3333333333333335,
+          "ci95": [
+            -3.3333333333333335,
+            10.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.6227188640567971,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "HBM": {
+        "metric": "HBM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 86.66666666666667,
+            "sd_across_runs": 34.28033318008816,
+            "seed_means": {
+              "11": 85.0,
+              "22": 90.0,
+              "33": 85.0
+            },
+            "sd_across_seed_means": 2.8867513459481287
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 90.0,
+            "sd_across_runs": 30.253169045376644,
+            "seed_means": {
+              "11": 85.0,
+              "22": 90.0,
+              "33": 95.0
+            },
+            "sd_across_seed_means": 5.0
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 3.3333333333333335,
+          "ci95": [
+            -3.3333333333333335,
+            10.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.6227188640567971,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "IFR": {
+        "metric": "IFR",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 81.66666666666667,
+            "sd_across_runs": 39.02049294994231,
+            "seed_means": {
+              "11": 80.0,
+              "22": 80.0,
+              "33": 85.0
+            },
+            "sd_across_seed_means": 2.8867513459481287,
+            "pass3": 0.8
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 83.33333333333333,
+            "sd_across_runs": 37.58230140014144,
+            "seed_means": {
+              "11": 85.0,
+              "22": 80.0,
+              "33": 85.0
+            },
+            "sd_across_seed_means": 2.8867513459481287,
+            "pass3": 0.8
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 1.6666666666666667,
+          "ci95": [
+            0.0,
+            5.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "RTC": {
+        "metric": "RTC",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 97.77777777777777,
+            "sd_across_runs": 13.538904904526452,
+            "seed_means": {
+              "11": 98.33333333333333,
+              "22": 95.0,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 2.5458753860865775
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 96.66666666666667,
+            "sd_across_runs": 18.10203347193925,
+            "seed_means": {
+              "11": 100.0,
+              "22": 90.0,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -1.1111111111111107,
+          "ci95": [
+            -4.999999999999999,
+            1.6666666666666672
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "constraint_pass": {
+        "metric": "constraint_pass",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 81.66666666666667,
+            "sd_across_runs": 39.02049294994231,
+            "seed_means": {
+              "11": 80,
+              "22": 80,
+              "33": 85
+            },
+            "sd_across_seed_means": 2.8867513459481287,
+            "pass3": 0.8
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 83.33333333333333,
+            "sd_across_runs": 37.58230140014144,
+            "seed_means": {
+              "11": 85,
+              "22": 80,
+              "33": 85
+            },
+            "sd_across_seed_means": 2.8867513459481287,
+            "pass3": 0.8
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 1.6666666666666667,
+          "ci95": [
+            0.0,
+            5.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "violation_count": {
+        "metric": "violation_count",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.21666666666666667,
+            "sd_across_runs": 0.49030141772790004,
+            "seed_means": {
+              "11": 0.25,
+              "22": 0.25,
+              "33": 0.15
+            },
+            "sd_across_seed_means": 0.05773502691896258
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.2,
+            "sd_across_runs": 0.4801129810537007,
+            "seed_means": {
+              "11": 0.15,
+              "22": 0.25,
+              "33": 0.2
+            },
+            "sd_across_seed_means": 0.05
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -0.016666666666666656,
+          "ci95": [
+            -0.08333333333333331,
+            0.03333333333333336
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "repair_rounds": {
+        "metric": "repair_rounds",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.16666666666666666,
+            "sd_across_runs": 0.668077602989218,
+            "seed_means": {
+              "11": 0.15,
+              "22": 0.35,
+              "33": 0
+            },
+            "sd_across_seed_means": 0.1755942292142123
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.26666666666666666,
+            "sd_across_runs": 0.7997174642327565,
+            "seed_means": {
+              "11": 0.1,
+              "22": 0.3,
+              "33": 0.4
+            },
+            "sd_across_seed_means": 0.15275252316519466
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 0.1,
+          "ci95": [
+            -0.033333333333333326,
+            0.2833333333333333
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.5009749512524374,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "tool_calls": {
+        "metric": "tool_calls",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 6.75,
+            "sd_across_runs": 4.417319533881014,
+            "seed_means": {
+              "11": 6.85,
+              "22": 7.45,
+              "33": 5.95
+            },
+            "sd_across_seed_means": 0.7549834435270749
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 7.083333333333333,
+            "sd_across_runs": 4.6588413001396605,
+            "seed_means": {
+              "11": 7.35,
+              "22": 5.95,
+              "33": 7.95
+            },
+            "sd_across_seed_means": 1.0263202878893767
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 0.33333333333333354,
+          "ci95": [
+            -0.23333333333333311,
+            0.8666666666666669
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.29088545572721364,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "system_wall_seconds": {
+        "metric": "system_wall_seconds",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 26.73994815412831,
+            "sd_across_runs": 20.011397329709407,
+            "seed_means": {
+              "11": 29.20709918549401,
+              "22": 28.756698541535297,
+              "33": 22.256046735355632
+            },
+            "sd_across_seed_means": 3.8896971777984657
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 38.45894500418023,
+            "sd_across_runs": 24.29594339889176,
+            "seed_means": {
+              "11": 41.394499108282616,
+              "22": 32.09732898752554,
+              "33": 41.88500691673253
+            },
+            "sd_across_seed_means": 5.514777260692916
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 11.718996850051917,
+          "ci95": [
+            8.291818677321427,
+            14.80439107498425
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 4.999750012499375e-05,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      }
+    },
+    "hard": {
+      "APM": {
+        "metric": "APM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 81.66666666666667,
+            "sd_across_runs": 39.02049294994231,
+            "seed_means": {
+              "11": 90.0,
+              "22": 75.0,
+              "33": 80.0
+            },
+            "sd_across_seed_means": 7.637626158259733
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 76.66666666666667,
+            "sd_across_runs": 42.65218680850986,
+            "seed_means": {
+              "11": 80.0,
+              "22": 80.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -4.999999999999999,
+          "ci95": [
+            -14.999999999999998,
+            4.999999999999999
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.5667716614169291,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "RBM": {
+        "metric": "RBM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 81.66666666666667,
+            "sd_across_runs": 39.02049294994231,
+            "seed_means": {
+              "11": 90.0,
+              "22": 75.0,
+              "33": 80.0
+            },
+            "sd_across_seed_means": 7.637626158259733
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 76.66666666666667,
+            "sd_across_runs": 42.65218680850986,
+            "seed_means": {
+              "11": 80.0,
+              "22": 80.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -4.999999999999999,
+          "ci95": [
+            -14.999999999999998,
+            4.999999999999999
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.5667716614169291,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "HBM": {
+        "metric": "HBM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 81.66666666666667,
+            "sd_across_runs": 39.02049294994231,
+            "seed_means": {
+              "11": 90.0,
+              "22": 75.0,
+              "33": 80.0
+            },
+            "sd_across_seed_means": 7.637626158259733
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 76.66666666666667,
+            "sd_across_runs": 42.65218680850986,
+            "seed_means": {
+              "11": 80.0,
+              "22": 80.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.773502691896257
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -4.999999999999999,
+          "ci95": [
+            -14.999999999999998,
+            4.999999999999999
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.5667716614169291,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "IFR": {
+        "metric": "IFR",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 81.66666666666667,
+            "sd_across_runs": 39.02049294994231,
+            "seed_means": {
+              "11": 90.0,
+              "22": 75.0,
+              "33": 80.0
+            },
+            "sd_across_seed_means": 7.637626158259733,
+            "pass3": 0.7
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 76.66666666666667,
+            "sd_across_runs": 42.65218680850986,
+            "seed_means": {
+              "11": 80.0,
+              "22": 80.0,
+              "33": 70.0
+            },
+            "sd_across_seed_means": 5.773502691896257,
+            "pass3": 0.55
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -4.999999999999999,
+          "ci95": [
+            -14.999999999999998,
+            4.999999999999999
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.5667716614169291,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "RTC": {
+        "metric": "RTC",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 100.0,
+            "sd_across_runs": 0.0,
+            "seed_means": {
+              "11": 100.0,
+              "22": 100.0,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 0.0
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 100.0,
+            "sd_across_runs": 0.0,
+            "seed_means": {
+              "11": 100.0,
+              "22": 100.0,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 0.0
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "constraint_pass": {
+        "metric": "constraint_pass",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 80,
+            "sd_across_runs": 40.33755872716886,
+            "seed_means": {
+              "11": 90,
+              "22": 75,
+              "33": 75
+            },
+            "sd_across_seed_means": 8.660254037844387,
+            "pass3": 0.65
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 76.66666666666667,
+            "sd_across_runs": 42.65218680850986,
+            "seed_means": {
+              "11": 80,
+              "22": 80,
+              "33": 70
+            },
+            "sd_across_seed_means": 5.773502691896257,
+            "pass3": 0.55
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -3.333333333333333,
+          "ci95": [
+            -14.999999999999998,
+            8.333333333333332
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.783960801959902,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "violation_count": {
+        "metric": "violation_count",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.2,
+            "sd_across_runs": 0.4033755872716886,
+            "seed_means": {
+              "11": 0.1,
+              "22": 0.25,
+              "33": 0.25
+            },
+            "sd_across_seed_means": 0.08660254037844387
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.23333333333333334,
+            "sd_across_runs": 0.4265218680850986,
+            "seed_means": {
+              "11": 0.2,
+              "22": 0.2,
+              "33": 0.3
+            },
+            "sd_across_seed_means": 0.05773502691896256
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 0.03333333333333333,
+          "ci95": [
+            -0.08333333333333333,
+            0.15
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.783960801959902,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "repair_rounds": {
+        "metric": "repair_rounds",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.2833333333333333,
+            "sd_across_runs": 0.6131791749276648,
+            "seed_means": {
+              "11": 0.2,
+              "22": 0.25,
+              "33": 0.4
+            },
+            "sd_across_seed_means": 0.10408329997330665
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 0.13333333333333333,
+            "sd_across_runs": 0.38911750073535767,
+            "seed_means": {
+              "11": 0.15,
+              "22": 0.1,
+              "33": 0.15
+            },
+            "sd_across_seed_means": 0.02886751345948128
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": -0.15000000000000002,
+          "ci95": [
+            -0.35000000000000003,
+            0.033333333333333326
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.2223888805559722,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "tool_calls": {
+        "metric": "tool_calls",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 9.483333333333333,
+            "sd_across_runs": 5.691181601618321,
+            "seed_means": {
+              "11": 8.35,
+              "22": 9.2,
+              "33": 10.9
+            },
+            "sd_across_seed_means": 1.2983964469041551
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 12.45,
+            "sd_across_runs": 5.273615168852629,
+            "seed_means": {
+              "11": 11.5,
+              "22": 12.65,
+              "33": 13.2
+            },
+            "sd_across_seed_means": 0.8674675786448733
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 2.966666666666667,
+          "ci95": [
+            1.483333333333333,
+            4.416666666666667
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.001399930003499825,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "system_wall_seconds": {
+        "metric": "system_wall_seconds",
+        "conditions": {
+          "baseline": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 31.481750540268454,
+            "sd_across_runs": 18.195995330449882,
+            "seed_means": {
+              "11": 27.79192151465104,
+              "22": 30.52909044381813,
+              "33": 36.12423966233619
+            },
+            "sd_across_seed_means": 4.247063970920071
+          },
+          "treatment": {
+            "n_runs": 60,
+            "n_cases": 20,
+            "mean": 49.79497021040685,
+            "sd_across_runs": 18.163750111984577,
+            "seed_means": {
+              "11": 46.41520586456754,
+              "22": 51.00919303535484,
+              "33": 51.960511731298176
+            },
+            "sd_across_seed_means": 2.9653595212668242
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 20,
+          "mean_difference": 18.3132196701384,
+          "ci95": [
+            13.127956165978443,
+            23.466707227279493
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 4.999750012499375e-05,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      }
+    },
+    "combined": {
+      "APM": {
+        "metric": "APM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 83.63891666666666,
+            "sd_across_runs": 36.60930257394943,
+            "seed_means": {
+              "11": 87.0,
+              "22": 81.41675,
+              "33": 82.5
+            },
+            "sd_across_seed_means": 2.960746277686311
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 82.61116666666666,
+            "sd_across_runs": 37.364567185776316,
+            "seed_means": {
+              "11": 82.5,
+              "22": 83.91675,
+              "33": 81.41675
+            },
+            "sd_across_seed_means": 1.2537019266290264
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": -1.0277499999999997,
+          "ci95": [
+            -7.222860416666665,
+            5.0000833333333325
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.7447627618619069,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "RBM": {
+        "metric": "RBM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 84.16666666666667,
+            "sd_across_runs": 36.658389694775266,
+            "seed_means": {
+              "11": 87.5,
+              "22": 82.5,
+              "33": 82.5
+            },
+            "sd_across_seed_means": 2.8867513459481287
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 83.33333333333333,
+            "sd_across_runs": 37.42405942825599,
+            "seed_means": {
+              "11": 82.5,
+              "22": 85.0,
+              "33": 82.5
+            },
+            "sd_across_seed_means": 1.4433756729740643
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": -0.8333333333333328,
+          "ci95": [
+            -7.499999999999999,
+            5.833333333333333
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "HBM": {
+        "metric": "HBM",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 84.16666666666667,
+            "sd_across_runs": 36.658389694775266,
+            "seed_means": {
+              "11": 87.5,
+              "22": 82.5,
+              "33": 82.5
+            },
+            "sd_across_seed_means": 2.8867513459481287
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 83.33333333333333,
+            "sd_across_runs": 37.42405942825599,
+            "seed_means": {
+              "11": 82.5,
+              "22": 85.0,
+              "33": 82.5
+            },
+            "sd_across_seed_means": 1.4433756729740643
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": -0.8333333333333328,
+          "ci95": [
+            -7.499999999999999,
+            5.833333333333333
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "IFR": {
+        "metric": "IFR",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 81.66666666666667,
+            "sd_across_runs": 38.856195407793436,
+            "seed_means": {
+              "11": 85.0,
+              "22": 77.5,
+              "33": 82.5
+            },
+            "sd_across_seed_means": 3.8188130791298667,
+            "pass3": 0.75
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 80.0,
+            "sd_across_runs": 40.167715620274706,
+            "seed_means": {
+              "11": 82.5,
+              "22": 80.0,
+              "33": 77.5
+            },
+            "sd_across_seed_means": 2.5,
+            "pass3": 0.675
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": -1.6666666666666663,
+          "ci95": [
+            -7.499999999999999,
+            4.166666666666666
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.7878106094695265,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "RTC": {
+        "metric": "RTC",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 98.88888888888889,
+            "sd_across_runs": 9.598215416657553,
+            "seed_means": {
+              "11": 99.16666666666667,
+              "22": 97.5,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 1.2729376930432894
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 98.33333333333333,
+            "sd_across_runs": 12.855586584927854,
+            "seed_means": {
+              "11": 100.0,
+              "22": 95.0,
+              "33": 100.0
+            },
+            "sd_across_seed_means": 2.8867513459481287
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": -0.5555555555555554,
+          "ci95": [
+            -2.4999999999999996,
+            0.8333333333333336
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "constraint_pass": {
+        "metric": "constraint_pass",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 80.83333333333333,
+            "sd_across_runs": 39.52625620991683,
+            "seed_means": {
+              "11": 85,
+              "22": 77.5,
+              "33": 80
+            },
+            "sd_across_seed_means": 3.8188130791298667,
+            "pass3": 0.725
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 80,
+            "sd_across_runs": 40.167715620274706,
+            "seed_means": {
+              "11": 82.5,
+              "22": 80,
+              "33": 77.5
+            },
+            "sd_across_seed_means": 2.5,
+            "pass3": 0.675
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": -0.833333333333333,
+          "ci95": [
+            -6.666666666666666,
+            5.0
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "violation_count": {
+        "metric": "violation_count",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 0.20833333333333334,
+            "sd_across_runs": 0.44713529494862686,
+            "seed_means": {
+              "11": 0.175,
+              "22": 0.25,
+              "33": 0.2
+            },
+            "sd_across_seed_means": 0.03818813079129867
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 0.21666666666666667,
+            "sd_across_runs": 0.4525062483125562,
+            "seed_means": {
+              "11": 0.175,
+              "22": 0.225,
+              "33": 0.25
+            },
+            "sd_across_seed_means": 0.03818813079129867
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": 0.008333333333333338,
+          "ci95": [
+            -0.05833333333333332,
+            0.075
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 1.0,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "repair_rounds": {
+        "metric": "repair_rounds",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 0.225,
+            "sd_across_runs": 0.6411976713787353,
+            "seed_means": {
+              "11": 0.175,
+              "22": 0.3,
+              "33": 0.2
+            },
+            "sd_across_seed_means": 0.06614378277661476
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 0.2,
+            "sd_across_runs": 0.6297925495448361,
+            "seed_means": {
+              "11": 0.125,
+              "22": 0.2,
+              "33": 0.275
+            },
+            "sd_across_seed_means": 0.07500000000000001
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": -0.025,
+          "ci95": [
+            -0.15833333333333335,
+            0.10833333333333334
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.8089095545222739,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "tool_calls": {
+        "metric": "tool_calls",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 8.116666666666667,
+            "sd_across_runs": 5.2551428725244245,
+            "seed_means": {
+              "11": 7.6,
+              "22": 8.325,
+              "33": 8.425
+            },
+            "sd_across_seed_means": 0.45023142197467025
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 9.766666666666667,
+            "sd_across_runs": 5.640092575277739,
+            "seed_means": {
+              "11": 9.425,
+              "22": 9.3,
+              "33": 10.575
+            },
+            "sd_across_seed_means": 0.7028216938408576
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": 1.6500000000000001,
+          "ci95": [
+            0.7749999999999999,
+            2.5583333333333336
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 0.0008999550022498875,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      },
+      "system_wall_seconds": {
+        "metric": "system_wall_seconds",
+        "conditions": {
+          "baseline": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 29.110849347198382,
+            "sd_across_runs": 19.19296233416449,
+            "seed_means": {
+              "11": 28.499510350072523,
+              "22": 29.642894492676714,
+              "33": 29.19014319884591
+            },
+            "sd_across_seed_means": 0.5758015809039649
+          },
+          "treatment": {
+            "n_runs": 120,
+            "n_cases": 40,
+            "mean": 44.12695760729354,
+            "sd_across_runs": 22.105140351822673,
+            "seed_means": {
+              "11": 43.90485248642508,
+              "22": 41.55326101144019,
+              "33": 46.92275932401535
+            },
+            "sd_across_seed_means": 2.691630740967986
+          }
+        },
+        "paired_second_minus_first": {
+          "n_cases": 40,
+          "mean_difference": 15.016108260095159,
+          "ci95": [
+            11.799583542465601,
+            18.264400860300317
+          ],
+          "ci_method": "percentile bootstrap of paired case means; seeds remain within case",
+          "p_value": 4.999750012499375e-05,
+          "test": "Monte Carlo paired sign-flip on case means",
+          "draws": 20000,
+          "random_seed": 683,
+          "interpretation": "Secondary outcomes and multiple comparisons are exploratory; no automatic superiority claim."
+        }
+      }
+    }
+  },
+  "failure_counts": {
+    "baseline": {
+      "no_output": 19,
+      "repeated_place": 3,
+      "budget": 1
+    },
+    "treatment": {
+      "no_output": 20,
+      "repeated_place": 4
+    }
+  },
+  "failure_examples": {
+    "baseline/no_output": {
+      "record": "baseline_G05_seed11_repeat1",
+      "case": {
+        "case_id": "G05",
+        "trip_duration": 5,
+        "interests": [
+          "Religious"
+        ],
+        "budget_level": "Medium"
+      },
+      "plan": null,
+      "error": {
+        "type": "BudgetError",
+        "status": null,
+        "stage": "generalist",
+        "message": "Model stage request limit reached"
+      },
+      "violations": [
+        {
+          "kind": "no_output",
+          "rule": "readable_plan",
+          "detail": "Itinerary must be an object"
+        }
+      ]
+    },
+    "baseline/repeated_place": {
+      "record": "baseline_G05_seed22_repeat1",
+      "case": {
+        "case_id": "G05",
+        "trip_duration": 5,
+        "interests": [
+          "Religious"
+        ],
+        "budget_level": "Medium"
+      },
+      "plan": {
+        "hotel_id": "HOT_00045",
+        "days": [
+          {
+            "day": 1,
+            "activities": [
+              "ACT_00813",
+              "ACT_00411"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              "ACT_00290",
+              "ACT_00994"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              "ACT_01085",
+              "ACT_00968"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 4,
+            "activities": [
+              "ACT_00962",
+              "ACT_01106"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 5,
+            "activities": [
+              "ACT_01122",
+              "ACT_00290"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          }
+        ]
+      },
+      "error": null,
+      "violations": [
+        {
+          "kind": "repeated_place",
+          "rule": "structure_Repeated activities found",
+          "detail": "Repeated activities found"
+        }
+      ]
+    },
+    "baseline/budget": {
+      "record": "baseline_H01_seed33_repeat1",
+      "case": {
+        "case_id": "H01",
+        "trip_duration": 1,
+        "interests": [
+          "Shopping",
+          "Entertainment"
+        ],
+        "budget_level": "Low",
+        "constraints": {
+          "max_km_per_day": 25,
+          "hotel_cap_sar": 350,
+          "nights": 1,
+          "minimum_interest_slots": {
+            "Shopping": 1,
+            "Entertainment": 1
+          }
+        }
+      },
+      "plan": {
+        "hotel_id": "HOT_00015",
+        "days": [
+          {
+            "day": 1,
+            "activities": [
+              "ACT_01031",
+              "ACT_00134"
+            ],
+            "restaurants": [
+              "RES_08687",
+              "RES_09884"
+            ]
+          }
+        ]
+      },
+      "error": null,
+      "violations": [
+        {
+          "kind": "budget",
+          "rule": "hotel_cost",
+          "detail": "401.250 SAR exceeds 350 SAR"
+        }
+      ]
+    },
+    "treatment/no_output": {
+      "record": "treatment_G05_seed11_repeat1",
+      "case": {
+        "case_id": "G05",
+        "trip_duration": 5,
+        "interests": [
+          "Religious"
+        ],
+        "budget_level": "Medium"
+      },
+      "plan": null,
+      "error": {
+        "type": "BudgetError",
+        "status": null,
+        "stage": "feasibility",
+        "message": "Model stage request limit reached"
+      },
+      "violations": [
+        {
+          "kind": "no_output",
+          "rule": "readable_plan",
+          "detail": "Itinerary must be an object"
+        }
+      ]
+    },
+    "treatment/repeated_place": {
+      "record": "treatment_G05_seed22_repeat1",
+      "case": {
+        "case_id": "G05",
+        "trip_duration": 5,
+        "interests": [
+          "Religious"
+        ],
+        "budget_level": "Medium"
+      },
+      "plan": {
+        "hotel_id": "HOT_00045",
+        "days": [
+          {
+            "day": 1,
+            "activities": [
+              "ACT_00813",
+              "ACT_00411"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              "ACT_00290",
+              "ACT_00994"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              "ACT_01085",
+              "ACT_00968"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 4,
+            "activities": [
+              "ACT_00962",
+              "ACT_01106"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          },
+          {
+            "day": 5,
+            "activities": [
+              "ACT_01122",
+              "ACT_00813"
+            ],
+            "restaurants": [
+              "RES_00658",
+              "RES_04796"
+            ]
+          }
+        ]
+      },
+      "error": null,
+      "violations": [
+        {
+          "kind": "repeated_place",
+          "rule": "structure_Repeated activities found",
+          "detail": "Repeated activities found"
+        }
+      ]
+    }
+  },
+  "failure_note": "Exclusive labels use the registered priority order; all labels are retained in the CSV. Labels describe outcomes, not proven causes."
+}

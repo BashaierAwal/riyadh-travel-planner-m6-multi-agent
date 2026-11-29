@@ -1,0 +1,35 @@
+{
+  "scope": "Complete matched main comparison, G20 plus H20; secondary comparisons pending",
+  "source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+  "completed": 240,
+  "expected": 240,
+  "passed": 193,
+  "failed": 47,
+  "archives": [
+    {
+      "file": "main-v1_G01-10.tar.xz",
+      "records": 60,
+      "bytes": 190220,
+      "sha256": "5ffeae50f0b5a3f871a00d6915c9e06fa976ad6d75eb864d98f007e10fac0848"
+    },
+    {
+      "file": "main-v1_G11-20.tar.xz",
+      "records": 60,
+      "bytes": 183028,
+      "sha256": "15b8629cd0a9008e7375794ec5ab5a1fd3ca8527160e6e19bffa44fde88551ce"
+    },
+    {
+      "file": "main-v1_H01-10.tar.xz",
+      "records": 60,
+      "bytes": 248880,
+      "sha256": "8a145a7e824357a6d89e479de38a4ac3a7eaf995a4df3306da2454e8281e907f"
+    },
+    {
+      "file": "main-v1_H11-20.tar.xz",
+      "records": 60,
+      "bytes": 248296,
+      "sha256": "ee68c9ac0bf57476ac8d655c0d0ff00fc1a9302303e7e68484e706f2e36d82e1"
+    }
+  ],
+  "instructions": "Extract all four archives into the same parent folder. Repeated manifest and source snapshot files are identical. Verify against the approved repository datasets."
+}

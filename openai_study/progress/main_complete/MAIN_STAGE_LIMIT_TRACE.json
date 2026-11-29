@@ -1,0 +1,102 @@
+{
+  "scope": "Trace-based description of the complete main H20 group; not a causal claim",
+  "groups": {
+    "baseline": {
+      "attempts": 60,
+      "passed": 48,
+      "errors_by_type_and_stage": [
+        {
+          "type": "BudgetError",
+          "stage": "generalist_repair",
+          "count": 3
+        },
+        {
+          "type": "BudgetError",
+          "stage": "generalist",
+          "count": 8
+        }
+      ]
+    },
+    "treatment": {
+      "attempts": 60,
+      "passed": 46,
+      "errors_by_type_and_stage": [
+        {
+          "type": "BudgetError",
+          "stage": "feasibility",
+          "count": 12
+        },
+        {
+          "type": "BudgetError",
+          "stage": "coordinator_plan",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "failed_feasibility_stages": [
+    {
+      "record": "treatment_H05_seed33_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 0
+    },
+    {
+      "record": "treatment_H10_seed33_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 0
+    },
+    {
+      "record": "treatment_H04_seed22_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 2
+    },
+    {
+      "record": "treatment_H17_seed22_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 0
+    },
+    {
+      "record": "treatment_H16_seed33_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 3
+    },
+    {
+      "record": "treatment_H12_seed33_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 2
+    },
+    {
+      "record": "treatment_H08_seed33_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 3
+    },
+    {
+      "record": "treatment_H20_seed22_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 5
+    },
+    {
+      "record": "treatment_H12_seed11_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 1
+    },
+    {
+      "record": "treatment_H05_seed11_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 0
+    },
+    {
+      "record": "treatment_H17_seed11_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 4
+    },
+    {
+      "record": "treatment_H16_seed11_repeat1",
+      "calls": 12,
+      "repeated_identical_calls": 0
+    }
+  ],
+  "failed_feasibility_stages_with_identical_repeated_calls": 7,
+  "proposed_first_fix": "Test a bounded final handover, reserving room for a final JSON response and avoiding repeated identical searches. Do not change this closed benchmark; validate changes on separate new cases.",
+  "causal_check": "Compare the matched component-removal groups when complete; their results may support or weaken this explanation."
+}
