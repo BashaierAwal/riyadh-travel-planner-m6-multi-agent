@@ -1,0 +1,72 @@
+[
+  {
+    "version": "pilot-v1",
+    "status": "complete",
+    "records": 2,
+    "requests": 18,
+    "wall_seconds": 52.20313787495252,
+    "cost_usd": null,
+    "outcomes": [
+      {
+        "condition": "baseline",
+        "success": true,
+        "error": null
+      },
+      {
+        "condition": "treatment",
+        "success": false,
+        "error": {
+          "type": "BudgetError",
+          "status": null,
+          "stage": "activities",
+          "message": "Model stage request limit reached"
+        }
+      }
+    ]
+  },
+  {
+    "version": "pilot-v2",
+    "status": "complete",
+    "records": 2,
+    "requests": 18,
+    "wall_seconds": 51.939504708047025,
+    "cost_usd": null,
+    "outcomes": [
+      {
+        "condition": "baseline",
+        "success": true,
+        "error": null
+      },
+      {
+        "condition": "treatment",
+        "success": false,
+        "error": {
+          "type": "BudgetError",
+          "status": null,
+          "stage": "activities",
+          "message": "Model stage request limit reached"
+        }
+      }
+    ]
+  },
+  {
+    "version": "pilot-v3",
+    "status": "complete",
+    "records": 2,
+    "requests": 17,
+    "wall_seconds": 49.77480291691609,
+    "cost_usd": 0.012533600000000002,
+    "outcomes": [
+      {
+        "condition": "baseline",
+        "success": true,
+        "error": null
+      },
+      {
+        "condition": "treatment",
+        "success": true,
+        "error": null
+      }
+    ]
+  }
+]

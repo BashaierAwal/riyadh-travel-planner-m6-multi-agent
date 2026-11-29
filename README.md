@@ -1,3 +1,7 @@
+## Current review study
+
+The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). Generation and final analysis are not yet complete. Dataset permission questions remain open.
+
 # M6 review revision
 
 The revised comparison follows the updated M5 evaluation. It keeps the approved datasets and G01–G20, adds H01–H20, and gives both systems the same checking tools and a maximum of three repairs.
