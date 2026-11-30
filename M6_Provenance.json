@@ -30,6 +30,10 @@
     "historical_records_pooled": false,
     "approved_data_changed": false,
     "original_twenty_cases_changed": false,
-    "protocol": "openai_study/PROTOCOL.md"
+    "protocol": "openai_study/PROTOCOL.md",
+    "completed_attempts": 540,
+    "evidence_status": "complete_and_replay_verified",
+    "results": "reports/M6_Review_Report.md",
+    "evidence_manifest": "openai_study/evidence/complete/EVIDENCE_MANIFEST.json"
   }
 }

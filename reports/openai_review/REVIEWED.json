@@ -1,0 +1,13 @@
+{
+  "figures_reviewed": true,
+  "reports_reviewed": true,
+  "checks_passed": true,
+  "formal_attempts": 540,
+  "checked_utc": "2026-11-30T00:58:53.671176+00:00",
+  "artifact_sha256": {
+    "M5/reports/M5_REPORT.md": "0b5a7cd75c10e696f903a787227c4b49af48f1f428d4061e75c98c095e136731",
+    "M6/reports/M6_Review_Report.md": "c61e48dc09b0bffa868ca53f3a287b39f65f44bb0482836ce920914401593ba2",
+    "local_run/openai_runs/final_analysis/MAIN_CONSTRAINTS.png": "561d70bfc9c9ddf942dfceba5981706af00a08160aee2c64df9dc5dceca2089f",
+    "local_run/openai_runs/final_analysis/PAIRED_DIFFERENCES.png": "46fd6df23f427778c67c589501b7fd5d4034b098bf75a38ab6cfe31a72412d15"
+  }
+}

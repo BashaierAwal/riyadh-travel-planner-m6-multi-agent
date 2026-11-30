@@ -2,6 +2,8 @@
 from openai_study.provider import DollarLedger, PRICES
 from revision.provider import BudgetError
 
+CASH_CAP_USD=4.90
+
 CACHED_INPUT_PRICES={'gpt-4.1-mini-2025-04-14':0.10,
                      'gpt-4o-mini-2024-07-18':0.075,
                      'gpt-4.1-2025-04-14':0.50}
@@ -24,6 +26,14 @@ def amounts(rows):
 
 
 class CashLedger(DollarLedger):
+    def __init__(self, path, cap=4.50):
+        # The frozen controller passes its original global funding guard.
+        # The external runner uses more of the already authorised $5 credit.
+        # This does not change any model-stage or per-attempt request allowance.
+        if cap != 4.50:
+            raise BudgetError('Unexpected original funding policy')
+        super().__init__(path, CASH_CAP_USD)
+
     @property
     def used(self):
         return amounts(self.rows)['cash_guard_estimate_usd']

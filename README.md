@@ -1,6 +1,6 @@
 ## Current review study
 
-The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). The [240-attempt main comparison](openai_study/PROGRESS.md) is complete and verified. Secondary comparisons and final combined analysis are still running. Dataset permission questions remain open.
+The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). All **540 revised attempts are complete and replay-verified**. See the [results and evidence](openai_study/PROGRESS.md). Dataset permission questions remain open.
 
 # M6 review revision
 
@@ -11,13 +11,13 @@ The revised comparison follows the updated M5 evaluation. It keeps the approved 
 - [Current protocol](openai_study/PROTOCOL.md)
 - [Current status](revision/STATUS.md)
 - [Current study status](reports/M6_Current_Status.md)
-- [Draft of the revised M6 evaluation](reports/M6_Review_Report_Draft.md)
+- [Completed revised M6 evaluation](reports/M6_Review_Report.md)
 - [Original and harder cases](revision/cases/)
 - [Shared implementation and run instructions](openai_study/README.md)
 - [Development pilot results](openai_study/PILOT_REVIEW.json)
 - [Dataset references and licence checks](revision/DATA_SOURCES.md)
 
-The new [reproduction notebook](notebooks/M6_OpenAI_Review.ipynb) starts with all paid-run controls off. The new formal comparison is not yet complete. The earlier experiment and its evidence are preserved below as history. Its results are not results for the harder requests or the revised repair workflow.
+The new [reproduction notebook](notebooks/M6_OpenAI_Review.ipynb) starts with all paid-run controls off. The new formal comparison is complete and reported in [the revised evaluation](reports/M6_Review_Report.md). The earlier experiment and its evidence are preserved below as history. Its results are not results for the harder requests or the revised repair workflow.
 
 ## Earlier M6 experiment
 

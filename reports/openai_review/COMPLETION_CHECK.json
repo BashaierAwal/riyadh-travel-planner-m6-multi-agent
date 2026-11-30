@@ -1,0 +1,12 @@
+{
+  "status": "540_complete_and_replayed",
+  "source_commit": "b1847286cadf7d64c4003619fae54841da2e2297",
+  "formal_attempts": 540,
+  "conservative_guard_total_usd": 4.456265350000004,
+  "spending_guard_usd": 4.9,
+  "uncached_estimate_usd": 7.221343749999983,
+  "reported_cache_discount_usd": 2.7650783999999793,
+  "unknown_usage_reservations": 6,
+  "dataset_permissions": "Restaurant and mall clarification still pending",
+  "publication_status": "Complete evidence and reviewed reports; repository commit records publication"
+}

@@ -15,9 +15,9 @@ No key or live call is needed. Five provider tests and twenty-three revision tes
 
 ## Formal generation
 
-The current study is already running on its original Mac. Do not start a second copy against another output folder or spending ledger. One worker holds an exclusive lock and saves each completed attempt. Display sleep is allowed while the task's temporary sleep-prevention process keeps the computer working; shutdown or closing the lid can interrupt it.
+The study is complete. The saved evidence can be replayed without a key or any paid request. The commands below are for a separately authorised reproduction; starting them makes new paid calls. A worker uses an exclusive lock and saves each completed attempt.
 
-The current Mac also has bounded [connection recovery](CONNECTION_RECOVERY.md) and the documented [cash-accounting update](CASH_GUARD.md). These operational changes preserve the frozen model/workflow code and all saved attempts.
+The completed Mac execution used bounded [connection recovery](CONNECTION_RECOVERY.md) and the documented [cash-accounting update](CASH_GUARD.md). These operational changes preserve the frozen model/workflow code and all saved attempts.
 
 For a separately authorised reproduction, use the frozen source above. Keep a restricted API key in a private local file outside the repository and output archives. Pass its path, never its value:
 
@@ -28,7 +28,7 @@ python -u -m openai_study.controller \
   --ledger /private/study-budget.json
 ```
 
-This command spends API credit. The shared conservative cash guard is $4.50, including pilots if the same ledger is reused. The current run recognises only [reported cache discounts](CASH_GUARD.md); the frozen runner alone uses the earlier uncached estimate. It starts with a separate two-run G01 repeatability check and then runs the 540 registered attempts. A service or spending stop requires inspection; completed failures are not retried. To stop safely, create `STOP_AFTER_RECORD` inside the output folder. It stops between attempts. Remove that file only when intentionally resuming the same study. Inspect interrupted folders before any recovery.
+This command spends API credit and uses the frozen controller's original $4.50 uncached guard. The completed Mac execution instead used the documented [external accounting wrapper](CASH_GUARD.md), recognising only reported cache discounts and ending with a $4.90 global guard within the approved $5. The shared ledger included development requests as well as the formal study. It starts with a separate two-run G01 repeatability check and then runs the 540 registered attempts. A service or spending stop requires inspection; completed failures are not retried. To stop safely, create `STOP_AFTER_RECORD` inside the output folder. It stops between attempts. Remove that file only when intentionally resuming the same study. Inspect interrupted folders before any recovery.
 
 ## Verify saved evidence
 
@@ -46,4 +46,4 @@ Main results are separated into original, hard and combined groups. Component an
 
 ## Before submission
 
-Insert the completed report tables, resource use and real failure examples only after replay passes. Review both repository links. Restaurant permission and clarification of the mall source terms are still needed from the group; do not state that licences are cleared until evidence is received.
+The completed report includes replayed tables, resource use and real failure examples. Saved evidence and figures are linked from the study progress page. Restaurant permission and clarification of the mall source terms are still needed from the group; do not state that licences are cleared until evidence is received.

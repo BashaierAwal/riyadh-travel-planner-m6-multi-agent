@@ -1,7 +1,7 @@
-# Revised M6 status — 29 November 2026
+# Revised M6 status — 30 November 2026
 
-The current review study uses OpenAI and requires 540 new attempts. Generation is running; complete revised findings are not yet available. See the [revised report draft](M6_Review_Report_Draft.md) and [provider amendment](../openai_study/PROTOCOL.md).
+All 540 new OpenAI attempts are complete and replay-verified. Read the [completed revised report](M6_Review_Report.md), [results](openai_review/M6_REVISED_RESULTS.md) and [evidence manifest](../openai_study/evidence/complete/EVIDENCE_MANIFEST.json).
 
-The earlier 9 November formal-v3 comparison remains historical evidence in [M6_Report.md](M6_Report.md). It does not complete the new hard-case, component-removal and model comparisons. Partial Gemini revision records are also preserved separately.
+On H01–H20, constraint success was 80.00% for the generalist and 76.67% for the full team. The paired difference was −3.33 percentage points (95% interval −15.00 to 8.33), so the study does not establish a clear advantage for either system.
 
-The approved datasets and original cases are unchanged. Dataset permission questions remain open.
+The earlier formal-v3 comparison and partial Gemini records remain separate historical evidence. The approved datasets, original cases and original M5 results are unchanged. Restaurant permission and the mall terms still need clarification from the group.

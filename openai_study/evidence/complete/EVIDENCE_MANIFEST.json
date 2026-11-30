@@ -1,0 +1,96 @@
+{
+  "scope": "Complete formal evidence plus separate repeatability check",
+  "formal_attempts": 540,
+  "repeatability_attempts": 2,
+  "archives": [
+    {
+      "file": "main-v1_G01-10.tar.xz",
+      "version": "main-v1",
+      "case_group": "G01-10",
+      "records": 60,
+      "sha256": "5ffeae50f0b5a3f871a00d6915c9e06fa976ad6d75eb864d98f007e10fac0848",
+      "bytes": 190220
+    },
+    {
+      "file": "main-v1_G11-20.tar.xz",
+      "version": "main-v1",
+      "case_group": "G11-20",
+      "records": 60,
+      "sha256": "15b8629cd0a9008e7375794ec5ab5a1fd3ca8527160e6e19bffa44fde88551ce",
+      "bytes": 183028
+    },
+    {
+      "file": "main-v1_H01-10.tar.xz",
+      "version": "main-v1",
+      "case_group": "H01-10",
+      "records": 60,
+      "sha256": "8a145a7e824357a6d89e479de38a4ac3a7eaf995a4df3306da2454e8281e907f",
+      "bytes": 248880
+    },
+    {
+      "file": "main-v1_H11-20.tar.xz",
+      "version": "main-v1",
+      "case_group": "H11-20",
+      "records": 60,
+      "sha256": "ee68c9ac0bf57476ac8d655c0d0ff00fc1a9302303e7e68484e706f2e36d82e1",
+      "bytes": 248296
+    },
+    {
+      "file": "ablation-v1_H01-10.tar.xz",
+      "version": "ablation-v1",
+      "case_group": "H01-10",
+      "records": 60,
+      "sha256": "1982ad563ad82abfa56852b8451c8101ba33ebf1f11759435bde7a8863e1c9ab",
+      "bytes": 259772
+    },
+    {
+      "file": "ablation-v1_H11-20.tar.xz",
+      "version": "ablation-v1",
+      "case_group": "H11-20",
+      "records": 60,
+      "sha256": "5221c6e9256f0e37fc82147f15934104eb04abdee70af347f76881857d09c163",
+      "bytes": 274712
+    },
+    {
+      "file": "second-model-v1_H01-10.tar.xz",
+      "version": "second-model-v1",
+      "case_group": "H01-10",
+      "records": 60,
+      "sha256": "29950a6ce87a2753cc3a58cc59378bbb0e82a22503e3a510021743f2f4131fc5",
+      "bytes": 228868
+    },
+    {
+      "file": "second-model-v1_H11-20.tar.xz",
+      "version": "second-model-v1",
+      "case_group": "H11-20",
+      "records": 60,
+      "sha256": "f2e0d027c1783d61e1e271bcb92f80f3a798d7ca22cbab9d6a7bad536e5c65a2",
+      "bytes": 217000
+    },
+    {
+      "file": "coordinator-v1_H01-10.tar.xz",
+      "version": "coordinator-v1",
+      "case_group": "H01-10",
+      "records": 30,
+      "sha256": "712d64b3af5202cf4123c9338e563543d2835320744acb5238ef928410704ec0",
+      "bytes": 164748
+    },
+    {
+      "file": "coordinator-v1_H11-20.tar.xz",
+      "version": "coordinator-v1",
+      "case_group": "H11-20",
+      "records": 30,
+      "sha256": "f17b9147f21a6c59ba8d9b5441c94b73c2b6dff02d4e72bb84459be9a39b5201",
+      "bytes": 158944
+    },
+    {
+      "file": "repeatability-v1_G01-10.tar.xz",
+      "version": "repeatability-v1",
+      "case_group": "G01-10",
+      "records": 2,
+      "sha256": "ddb1e9f5e04b54a5873dc6d7763d03b9a1c61d3fb15392e1ece1cbbc0de4e2e8",
+      "bytes": 32204
+    }
+  ],
+  "instructions": "Extract all archives into the same parent folder. Repeated manifest/source snapshot files are byte-identical. No key is required for replay."
+}
