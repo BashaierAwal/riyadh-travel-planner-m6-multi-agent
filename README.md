@@ -73,9 +73,7 @@ This procedure reproduces the analysis of saved experimental evidence rather tha
 
 # M6 — Riyadh Travel Planner
 
-مشروع M6 مستقل عن M5، بدفتر Colab وتسليم مستقلين.
-
-Independent three-agent implementation and controlled evaluation. M5 is preserved in its separate repository.
+M6 is an independent three-agent implementation and controlled evaluation, with its own Colab notebook and submission. M5 is preserved in its separate repository.
 
 Start with [M6_README.md](M6_README.md), [the protocol](docs/M6_Experiment_Protocol.md), and [the bilingual team guide](M6_Team_Guide.html).
 
