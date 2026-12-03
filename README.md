@@ -1,6 +1,7 @@
 ## Current review study
 
 The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). All **540 revised attempts are complete and replay-verified**. See the [results and evidence](openai_study/PROGRESS.md). Written permission was obtained from the Riyadh Mall dataset owner to redistribute the processed dataset with proper attribution. Redistribution permission for Riyadh Restaurants 20K remains pending.
+
 The OpenAI Responses API did not support a seed parameter in our experimental setup. Therefore, three repetitions were conducted for each test case under identical settings within each configuration. Labels 11, 22 and 33 identify repetitions rather than fixed generation seeds. The evaluation reports means, sample standard deviations and paired 95% confidence intervals.
 
 # M6 review revision
