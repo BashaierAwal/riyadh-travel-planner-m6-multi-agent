@@ -23,7 +23,9 @@ The P00 pilot is operational validation, not evidence that the team always succe
 
 Analysis keeps each case's three repetitions together. Report G20, H20 and combined main results separately, mean and SD, paired case-level bootstrap intervals with 20,000 draws, exploratory sign-flip tests, and success on all three attempts. Compare component removals and the alternate coordinator against the matched H20 full-team subset. All failures remain in denominators. Do not report comparative conclusions until the relevant grid is complete and replay-verified.
 
-Dataset permission questions remain open until the group provides evidence for the restaurant data and clarifies the mall dataset terms. Test completion does not resolve that item.
+At the time of this amendment, dataset permission questions remained open for the restaurant data and the mall dataset terms.
+
+**Subsequent dataset permission update:** Written permission was obtained from the Riyadh Mall dataset owner to redistribute the processed dataset in a public GitHub research repository with proper attribution. The Riyadh Restaurants 20K dataset owner was contacted to clarify redistribution permissions, and confirmation remains pending. See [dataset references and licence checks](../revision/DATA_SOURCES.md). Test completion does not establish redistribution rights.
 
 Sources: [function calling](https://developers.openai.com/api/docs/guides/function-calling), [model retirement dates](https://developers.openai.com/api/docs/deprecations), [4o mini](https://developers.openai.com/api/docs/models/gpt-4o-mini), [4.1 mini](https://developers.openai.com/api/docs/models/gpt-4.1-mini).
 
