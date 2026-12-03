@@ -28,7 +28,7 @@ All 540 registered OpenAI attempts are complete and independently replayed. Comp
 On H01–H20, the full-team difference was -3.33 percentage points (95% paired interval -15.00 to 8.33). The interval includes zero, so these cases do not establish a clear advantage for either system. This conclusion concerns the complete final-plan checks on this fixed dataset; it does not establish booking feasibility.
 
 
-Values are percentages except where indicated. ± is the sample SD of the three repetition means. The API received no seed parameter. Intervals resample paired case averages, keeping all three repetitions together. SD across individual runs and exploratory sign-flip tests are in the JSON.
+Values are percentages except where indicated. ± is the sample SD of the three repetition means. The OpenAI Responses API did not support a seed parameter in our experimental setup. Therefore, three repetitions were conducted for each test case under identical settings within each configuration. Labels 11, 22 and 33 identify repetitions rather than fixed generation seeds. Intervals resample paired case averages, keeping all three repetitions together. SD across individual runs and exploratory sign-flip tests are in the JSON.
 
 ## Success on all three repetitions
 
@@ -77,7 +77,7 @@ Costs use the published snapshot prices and observed token counts, ignoring cach
 
 Each grid summary includes exclusive failure counts, all overlapping rule violations, real saved examples and service or request-limit errors. A no-output failure is counted as a failed attempt. Constraint labels describe observed outcomes; component comparisons are needed before attributing them to a design choice.
 
-Checks use straight-line distances and historical hotel medians. They do not verify road travel, opening hours, live prices or bookings. Only twenty hard cases and three repetitions were tested. Restaurant redistribution permission and the mall source terms still need evidence from the group.
+Checks use straight-line distances and historical hotel medians. They do not verify road travel, opening hours, live prices or bookings. Only twenty hard cases and three repetitions were tested. Written permission was obtained for redistribution of the processed Riyadh Mall dataset in a public GitHub research repository with proper attribution. Redistribution permission for Riyadh Restaurants 20K remains pending. See [dataset references and licence checks](../../revision/DATA_SOURCES.md).
 
 ## Observed main failures
 
