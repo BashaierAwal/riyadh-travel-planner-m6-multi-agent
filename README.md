@@ -21,6 +21,52 @@ The revised comparison follows the updated M5 evaluation. It keeps the approved 
 
 The new [reproduction notebook](notebooks/M6_OpenAI_Review.ipynb) starts with all paid-run controls off. The new formal comparison is complete and reported in [the revised evaluation](reports/M6_Review_Report.md). The earlier experiment and its evidence are preserved below as history. Its results are not results for the harder requests or the revised repair workflow.
 
+## M7 offline reproduction
+
+The final M7 report is supported by an independently checked offline reproduction script. The script reproduces the descriptive results, paired statistical tests, ablation confidence intervals, and Figures 2–5 from the saved experimental records without making new API calls.
+
+- [M7 reproduction script](scripts/Reproduce_M7_Results.py)
+- [Final verification report](reports/FINAL_VERIFICATION_REPORT.json)
+- [Verified M6 input snapshot](https://github.com/BashaierAwal/riyadh-travel-planner-m6-multi-agent/tree/8fa21e338f450cd3c55ed14d2bb3e6b65ff4a7f6)
+
+### Reproduction instructions
+
+Use Python 3.12 or later and install the required libraries:
+
+```bash
+python -m pip install numpy pandas scipy statsmodels matplotlib
+```
+
+Use the original verified M6 ZIP snapshot associated with commit `8fa21e338f450cd3c55ed14d2bb3e6b65ff4a7f6`. The script checks the ZIP integrity and embedded commit identifier. Access to the snapshot and its datasets is subject to the documented redistribution restrictions.
+
+From the repository root, run:
+
+```bash
+python scripts/Reproduce_M7_Results.py --m6-zip riyadh-travel-planner-m6-multi-agent-main.zip --output M7_reproduction
+```
+
+The input ZIP must be available locally under the specified filename, and the output directory must not already exist.
+
+The script generates 13 CSV files, four figures in PNG and PDF formats, a SHA-256 output manifest, and a verification summary.
+
+### Final verification results
+
+| Verification | Result |
+|---|---:|
+| Formal experimental attempts | 540 |
+| Score comparisons | 8,100 |
+| Failure-label comparisons | 1,080 |
+| Total score and label comparisons | 9,180 |
+| Score and failure-label mismatches | 0 |
+| Numerical CSV comparisons | 13/13 passed |
+| CSV integrity checks | 13/13 passed |
+| Generated figure file checks | 8/8 passed |
+| New API calls | 0 |
+
+The standalone reproduction was tested successfully, and all 13 CSV outputs were numerically equivalent to the separately calculated reference outputs using relative and absolute tolerances of `1e-12`. The generated figures reproduce the underlying numerical results but are not necessarily visually identical to the report figures.
+
+This procedure reproduces the analysis of saved experimental evidence rather than generating new model responses. No API key or additional model expenditure is required.
+
 ## Earlier M6 experiment
 
 **Updated 9 November 2026: formal-v3 completed and verified — 120 live records, 484 HTTP requests. See reports/M6_Report.md for the completed comparison. Earlier incomplete versions are preserved separately.**
