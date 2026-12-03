@@ -1,6 +1,7 @@
 ## Current review study
 
-The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). All **540 revised attempts are complete and replay-verified**. See the [results and evidence](openai_study/PROGRESS.md). Dataset permission questions remain open.
+The new OpenAI study uses separate matched cohorts; partial Gemini records remain historical evidence. See the [provider amendment and fixed comparison plan](openai_study/PROTOCOL.md). All **540 revised attempts are complete and replay-verified**. See the [results and evidence](openai_study/PROGRESS.md). Written permission was obtained from the Riyadh Mall dataset owner to redistribute the processed dataset with proper attribution. Redistribution permission for Riyadh Restaurants 20K remains pending.
+The OpenAI Responses API did not support a seed parameter in our experimental setup. Therefore, three repetitions were conducted for each test case under identical settings within each configuration. Labels 11, 22 and 33 identify repetitions rather than fixed generation seeds. The evaluation reports means, sample standard deviations and paired 95% confidence intervals.
 
 # M6 review revision
 
@@ -59,4 +60,4 @@ Source pages were checked on 27 November 2026. The approved processed CSVs remai
 | [Riyadh Restaurants 20K](https://www.kaggle.com/datasets/fahd09/riyadh-restaurants-20k) | Fahd (fahd09) | Unknown |
 | [Riyadh Hotels](https://www.kaggle.com/datasets/mohammedalsubaie/riyadh-hotels) | Mohammed Alsubaie | Apache 2.0 |
 
-The restaurant licence and the conflicting shopping-source description remain unresolved. See [the full source references and checks](revision/DATA_SOURCES.md). No claim of complete redistribution clearance is made.
+Written permission was obtained from the Riyadh Mall dataset owner to include the processed dataset in a public GitHub research repository with proper attribution. The Riyadh Restaurants 20K dataset owner was contacted to clarify redistribution permissions, and confirmation remains pending. Public availability does not establish redistribution permission. Data without confirmed redistribution rights should not be publicly shared. See [the full source references and checks](revision/DATA_SOURCES.md). No claim of complete redistribution clearance is made.
