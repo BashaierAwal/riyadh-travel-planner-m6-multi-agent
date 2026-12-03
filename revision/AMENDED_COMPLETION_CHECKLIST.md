@@ -1,4 +1,4 @@
-> Historical Gemini completion checklist. The active OpenAI cohort has its own [completion instructions](../openai_study/README.md). Gemini attempts do not fill the new 540-attempt grid.
+> **Historical document:** This checklist is retained as a record of the amended Gemini study. All 540 formal OpenAI attempts have since been completed. Gemini attempts remain separate historical evidence and are not included in the completed OpenAI comparison. See the [final M6 evaluation report](../reports/M6_Review_Report.md), the [OpenAI study documentation](../openai_study/README.md) and the [current dataset permission status](DATA_SOURCES.md).
 
 # Completing the amended Gemini study
 
