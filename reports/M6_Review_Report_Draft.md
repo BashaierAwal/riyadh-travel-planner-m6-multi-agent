@@ -1,5 +1,7 @@
-# M6 Revised Evaluation Draft
+# M6 Revised Evaluation Draft — Historical Archive
 
+> **Historical document:** This draft is retained to document the study's development and progress before completion. All 540 formal OpenAI attempts have since been completed. For the final methods, results, limitations and interpretation, see the [completed M6 evaluation report](M6_Review_Report.md). For the current dataset permission status, see [dataset references and licence checks](../revision/DATA_SOURCES.md).
+ 
 The revised study asks whether a team that checks and repairs a complete itinerary can meet competing travel requirements more reliably than a single planner. Both systems use the same approved Riyadh data and the same tools. The formal experiments are in progress; this draft covers the study design and interpretation rules.
 
 ## Related work
