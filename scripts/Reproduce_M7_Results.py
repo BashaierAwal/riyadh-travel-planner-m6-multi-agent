@@ -33,7 +33,9 @@ def main():
         for name in z.namelist():
             assert (workspace / name).resolve().is_relative_to(workspace)
         z.extractall(workspace)
-    project = workspace / 'riyadh-travel-planner-m6-multi-agent-main'
+    roots = [p for p in workspace.iterdir() if p.is_dir() and p.name.startswith("riyadh-travel-planner-m6-multi-agent-")]
+    assert len(roots) == 1, "Expected one extracted repository root"
+    project = roots[0]
     assert project.is_dir()
 
     import tarfile

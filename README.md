@@ -31,18 +31,20 @@ The final M7 report is supported by an independently checked offline reproductio
 
 ### Reproduction instructions
 
-Use Python 3.12 or later and install the required libraries:
+The repaired command was checked with Python 3.13.18 and the pinned analysis libraries below. Install these separately from any live experiment environment:
 
 ```bash
-python -m pip install numpy pandas scipy statsmodels matplotlib
+python -m pip install -r requirements-m7-reproduction.txt
 ```
 
-Use the original verified M6 ZIP snapshot associated with commit `8fa21e338f450cd3c55ed14d2bb3e6b65ff4a7f6`. The script checks the ZIP integrity and embedded commit identifier. Access to the snapshot and its datasets is subject to the documented redistribution restrictions.
+Download the [frozen M6 ZIP snapshot](https://github.com/BashaierAwal/riyadh-travel-planner-m6-multi-agent/archive/8fa21e338f450cd3c55ed14d2bb3e6b65ff4a7f6.zip) for commit `8fa21e338f450cd3c55ed14d2bb3e6b65ff4a7f6`. The script accepts the extracted repository folder name used by the official commit download, checks ZIP integrity and verifies the embedded commit identifier. Use this frozen snapshot rather than a ZIP of the current main branch. Access to the snapshot and its datasets remains subject to the documented redistribution restrictions.
 
 From the repository root, run:
 
 ```bash
-python scripts/Reproduce_M7_Results.py --m6-zip riyadh-travel-planner-m6-multi-agent-main.zip --output M7_reproduction
+python scripts/Reproduce_M7_Results.py \
+  --m6-zip riyadh-travel-planner-m6-multi-agent-8fa21e338f450cd3c55ed14d2bb3e6b65ff4a7f6.zip \
+  --output M7_reproduction
 ```
 
 The input ZIP must be available locally under the specified filename, and the output directory must not already exist.
@@ -58,12 +60,14 @@ The script generates 13 CSV files, four figures in PNG and PDF formats, a SHA-25
 | Failure-label comparisons | 1,080 |
 | Total score and label comparisons | 9,180 |
 | Score and failure-label mismatches | 0 |
-| Numerical CSV comparisons | 13/13 passed |
-| CSV integrity checks | 13/13 passed |
+| Earlier external-reference CSV comparison | Reported 13/13; reference files not published |
+| Generated CSV row counts and SHA-256 manifest | 13/13 passed |
 | Generated figure file checks | 8/8 passed |
 | New API calls | 0 |
 
-The standalone reproduction was tested successfully, and all 13 CSV outputs were numerically equivalent to the separately calculated reference outputs using relative and absolute tolerances of `1e-12`. The generated figures reproduce the underlying numerical results but are not necessarily visually identical to the report figures.
+The repaired script completed offline on the official frozen ZIP: all 9,180 saved-field and failure-label comparisons matched, the preserved resource CSV and scientific JSON summary matched, and 13 CSV files plus eight figure files were generated. Their row counts and the 13 CSV manifest hashes were checked. No model API was called.
+
+The earlier verification report recorded 13/13 numerical comparisons against separately calculated reference outputs, with tolerances of `1e-12`. Those reference CSVs and the external comparison procedure have not been published. The command above does not repeat that separate reference comparison; generating 13 files and checking their hashes is a different check. The verification report retains the earlier claim with this limitation stated explicitly. The generated figures reproduce the numerical results and are not necessarily visually identical to the report figures.
 
 This procedure reproduces the analysis of saved experimental evidence rather than generating new model responses. No API key or additional model expenditure is required.
 
